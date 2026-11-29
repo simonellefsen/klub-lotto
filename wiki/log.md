@@ -2251,3 +2251,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-11-29 06:57 UTC] ingest | ordkløver | Category: `"Person"`; answer pattern `9` | outcome=submitted
 
+## [2026-11-29 06:58 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
