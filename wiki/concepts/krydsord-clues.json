@@ -161,6 +161,9 @@
   "AGITERE": [
     "IVRE"
   ],
+  "AGTEDE": [
+    "ÆREDE"
+  ],
   "ALDRIGIBONN": [
     "NIE"
   ],
@@ -211,6 +214,9 @@
   ],
   "ANSLOG": [
     "ESTIMEREDE"
+  ],
+  "ANSLÅ": [
+    "VURDERE"
   ],
   "ANSPORE": [
     "ILDNE"
@@ -605,6 +611,9 @@
   "BOKS": [
     "ÆSKE",
     "KASSE"
+  ],
+  "BOKSE": [
+    "ÆSKER"
   ],
   "BOLDKLUB": [
     "AGF",
@@ -1220,6 +1229,9 @@
   "ERFAREDE": [
     "LÆRTE"
   ],
+  "ERFARET": [
+    "LÆRT"
+  ],
   "ERHVERV": [
     "TURISME"
   ],
@@ -1295,7 +1307,8 @@
     "CYKELSMED",
     "SMED",
     "BAGER",
-    "MURER"
+    "MURER",
+    "GLARMESTER"
   ],
   "FAGUDTRYK": [
     "TERM"
@@ -1477,7 +1490,8 @@
     "TUNEN"
   ],
   "FJENDE": [
-    "ÆRKERIVAL"
+    "ÆRKERIVAL",
+    "UVEN"
   ],
   "FJOLLET": [
     "DUM"
@@ -1754,6 +1768,9 @@
   ],
   "FRIKVARTERET": [
     "PAUSEN"
+  ],
+  "FRISEREDE": [
+    "REDTE"
   ],
   "FRISERES": [
     "REDES"
@@ -2595,6 +2612,9 @@
   "HØFLIGTILTALE": [
     "DE"
   ],
+  "HØJDEPUNKT": [
+    "CLOU"
+  ],
   "HØJTGRIN": [
     "LATTERBRØL"
   ],
@@ -2733,7 +2753,8 @@
     "LOPPE",
     "MØL",
     "MARIEHØNE",
-    "TÆGE"
+    "TÆGE",
+    "GRÆSHOPPE"
   ],
   "INSEKTER": [
     "BIER"
@@ -2785,6 +2806,9 @@
   ],
   "IRRITERE": [
     "ÆRGRE"
+  ],
+  "IRRITERENDE": [
+    "TRÆLS"
   ],
   "IRRITERET": [
     "ÆRGRET"
@@ -3936,6 +3960,9 @@
     "NY",
     "NÆ"
   ],
+  "MÆNGDE": [
+    "SNES"
+  ],
   "MÆNGDER": [
     "SNESE"
   ],
@@ -4263,6 +4290,9 @@
   ],
   "OVERGANGEN": [
     "BROEN"
+  ],
+  "OVERHOVED": [
+    "PAVE"
   ],
   "OVERLEGEN": [
     "NONCHALANT"
@@ -5066,7 +5096,8 @@
     "LUNDEN"
   ],
   "SKOVGUD": [
-    "FAUN"
+    "FAUN",
+    "PAN"
   ],
   "SKOVNAVN": [
     "ROLD"
@@ -6264,6 +6295,9 @@
   "TÆRING": [
     "RUST"
   ],
+  "TÆRTE": [
+    "PIE"
+  ],
   "TÆT": [
     "NÆR",
     "NÆRT"
@@ -6494,7 +6528,8 @@
     "SOL"
   ],
   "VARMEKILDE": [
-    "ELOVN"
+    "ELOVN",
+    "OVN"
   ],
   "VED": [
     "ANER"
@@ -7465,6 +7500,9 @@
     "SKO"
   ],
   "[IMG]SNOW": [
+    "SNE"
+  ],
+  "[IMG]SNOWFLAKES": [
     "SNE"
   ],
   "[IMG]SNOWGLOBE": [
