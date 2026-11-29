@@ -2249,3 +2249,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-11-29 06:56 UTC] ingest | quiz | Hvilken spiller vandt Wimbledon-finalen i herresingle i 2019… | outcome=submitted
 
+## [2026-11-29 06:57 UTC] ingest | ordkløver | Category: `"Person"`; answer pattern `9` | outcome=submitted
+
