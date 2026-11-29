@@ -2247,3 +2247,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-11-29 06:56 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-11-29 06:56 UTC] ingest | quiz | Hvilken spiller vandt Wimbledon-finalen i herresingle i 2019… | outcome=submitted
+
