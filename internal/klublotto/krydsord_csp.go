@@ -521,3 +521,162 @@ func KrydsordAgreementScore(pattern string) int {
 	}
 	return n
 }
+
+// krydsordCellRefs maps each grid cell to the (slot, position) pairs that cover it.
+type krydsordCellRef struct {
+	id  string
+	pos int
+}
+
+func krydsordCellRefs(slots []KrydsordSlot) map[[2]int][]krydsordCellRef {
+	refs := map[[2]int][]krydsordCellRef{}
+	for _, s := range slots {
+		for k, cell := range s.Cells {
+			key := [2]int{cell.Row, cell.Col}
+			refs[key] = append(refs[key], krydsordCellRef{s.ID, k})
+		}
+	}
+	return refs
+}
+
+// KrydsordContradictedCells counts, per slot, the cells where a crossing word's
+// letter differs from the slot's own. Slots with no (or a wrong-length) answer
+// and slots nothing contradicts are absent.
+func KrydsordContradictedCells(slots []KrydsordSlot, answers map[string]string) map[string]int {
+	lengths := map[string]int{}
+	for _, s := range slots {
+		lengths[s.ID] = s.Length
+	}
+	letterAt := func(id string, pos int) (rune, bool) {
+		a := []rune(NormalizeDanishLetters(answers[id]))
+		if len(a) == 0 || len(a) != lengths[id] {
+			return 0, false
+		}
+		return a[pos], true
+	}
+	out := map[string]int{}
+	for _, refs := range krydsordCellRefs(slots) {
+		for _, r := range refs {
+			mine, ok := letterAt(r.id, r.pos)
+			if !ok {
+				continue
+			}
+			for _, o := range refs {
+				if o.id == r.id {
+					continue
+				}
+				if theirs, ok := letterAt(o.id, o.pos); ok && theirs != mine {
+					out[r.id]++
+					break
+				}
+			}
+		}
+	}
+	return out
+}
+
+// KrydsordSwap is one answer KrydsordFitToFixed replaced.
+type KrydsordSwap struct {
+	ID, From, To string
+}
+
+// KrydsordFitToFixed replaces each answer that contradicts a fixed slot (a
+// trusted dictionary answer) with one of the slot's own candidates that agrees
+// with every word crossing it, when there is one. answers is updated in place;
+// fixed slots themselves are never changed.
+//
+// The model does not always honour a dictionary pattern. On 2026-11-30 it was
+// handed D5 FURE=KEL and A11 PLADE "mønster=L. cands=[LP]" and still answered
+// A11=EP, then bent D5 into the non-word KEE to match. LP — A11's own dictionary
+// candidate — fit both crossings, so the clash was the model's, not the
+// dictionary's. Swapping here keeps the trusted answer instead of dropping it.
+func KrydsordFitToFixed(slots []KrydsordSlot, answers map[string]string, fixed map[string]bool, cands map[string][]string) []KrydsordSwap {
+	refs := krydsordCellRefs(slots)
+	lengths := map[string]int{}
+	for _, s := range slots {
+		lengths[s.ID] = s.Length
+	}
+	letterAt := func(id string, pos int) (rune, bool) {
+		a := []rune(NormalizeDanishLetters(answers[id]))
+		if len(a) == 0 || len(a) != lengths[id] {
+			return 0, false
+		}
+		return a[pos], true
+	}
+	ordered := append([]KrydsordSlot(nil), slots...)
+	sort.Slice(ordered, func(i, j int) bool { return ordered[i].ID < ordered[j].ID })
+
+	var swaps []KrydsordSwap
+	for changed := true; changed; {
+		changed = false
+		for _, s := range ordered {
+			cur := NormalizeDanishLetters(answers[s.ID])
+			if fixed[s.ID] || len([]rune(cur)) != s.Length {
+				continue
+			}
+			clashesFixed := false
+			for k, cell := range s.Cells {
+				mine := []rune(cur)[k]
+				for _, o := range refs[[2]int{cell.Row, cell.Col}] {
+					if o.id == s.ID || !fixed[o.id] {
+						continue
+					}
+					if theirs, ok := letterAt(o.id, o.pos); ok && theirs != mine {
+						clashesFixed = true
+					}
+				}
+			}
+			if !clashesFixed {
+				continue
+			}
+			for _, c := range cands[s.ID] {
+				c = NormalizeDanishLetters(c)
+				cr := []rune(c)
+				if len(cr) != s.Length || c == cur {
+					continue
+				}
+				fits := true
+				for k, cell := range s.Cells {
+					for _, o := range refs[[2]int{cell.Row, cell.Col}] {
+						if o.id == s.ID {
+							continue
+						}
+						if theirs, ok := letterAt(o.id, o.pos); ok && theirs != cr[k] {
+							fits = false
+						}
+					}
+				}
+				if fits {
+					answers[s.ID] = c
+					swaps = append(swaps, KrydsordSwap{ID: s.ID, From: cur, To: c})
+					changed = true
+					break
+				}
+			}
+		}
+	}
+	return swaps
+}
+
+// KrydsordMostContradictedFixed returns the fixed slots the crossings contradict
+// at the most cells (all of them on a tie), or nil when none is contradicted.
+// Dropping only these and then re-checking keeps a dictionary answer whose one
+// clash came from another, worse dictionary answer: on 2026-11-30 SÆT=GIB
+// clashed at all 3 of its cells, FURE=KEL at the single cell it shared with GIB,
+// and dropping both lost the right KEL.
+func KrydsordMostContradictedFixed(slots []KrydsordSlot, answers map[string]string, fixed map[string]bool) []string {
+	counts := KrydsordContradictedCells(slots, answers)
+	best := 0
+	var out []string
+	for id, n := range counts {
+		if !fixed[id] || n < best {
+			continue
+		}
+		if n > best {
+			best, out = n, nil
+		}
+		out = append(out, id)
+	}
+	sort.Strings(out)
+	return out
+}

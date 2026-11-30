@@ -1571,6 +1571,29 @@ func assembleKrydsordSolutionGrid(ctx context.Context, cfg *config.Config, provi
 		}
 	}
 
+	// fitToKnown swaps any answer that clashes with a trusted dictionary answer
+	// for one of that slot's own candidates which agrees with all its crossings
+	// (see klublotto.KrydsordFitToFixed). Run after every forcing of
+	// knownAnswers, so a model that ignores a pattern doesn't cost us the
+	// dictionary word.
+	fitToKnown := func(answers map[string]string) {
+		fixedIDs := map[string]bool{}
+		for id := range knownAnswers {
+			fixedIDs[id] = true
+		}
+		cands := map[string][]string{}
+		for id, cs := range perSlot {
+			for _, c := range cs {
+				if a := klublotto.NormalizeDanishLetters(c.Answer); !droppedAnswers[id][a] {
+					cands[id] = append(cands[id], a)
+				}
+			}
+		}
+		for _, sw := range klublotto.KrydsordFitToFixed(slots, answers, fixedIDs, cands) {
+			fmt.Printf("       [assemble] %s=%s clashes with a dictionary answer — using its candidate %s, which fits every crossing\n", sw.ID, sw.From, sw.To)
+		}
+	}
+
 	// slotPattern returns the crossing pattern for a slot ("." = unknown), plus
 	// the count of fixed letters in it. matchesPattern tests a candidate rune-wise.
 	slotPattern := func(s klublotto.KrydsordSlot) (string, int) {
@@ -1775,6 +1798,7 @@ func assembleKrydsordSolutionGrid(ctx context.Context, cfg *config.Config, provi
 				delete(answers, id)
 			}
 		}
+		fitToKnown(answers)
 		// Echo the answers used this attempt (model's + forced dictionary answers).
 		ids := make([]string, 0, len(answers))
 		for id := range answers {
@@ -1821,40 +1845,55 @@ func assembleKrydsordSolutionGrid(ctx context.Context, cfg *config.Config, provi
 			// only) left the stale letter in the retry prompt's mønster= patterns
 			// and in cands=[…], which pushed the model to "fix" the crossing WORD
 			// instead — turning MATEMATIK into the non-word MATEMDTIK.
+			//
+			// Drop the most-contradicted dictionary answers first and re-check
+			// before dropping more: a dict answer whose only clash is with a worse
+			// dict answer stays (2026-11-30: SÆT=GIB clashed at all 3 cells, FURE=KEL
+			// only where it met GIB — dropping both lost the right KEL).
 			if involved, _ := klublotto.KrydsordConflictSlots(slots, answers); len(involved) > 0 {
 				droppedNow := false
-				for _, id := range involved {
-					ans, ok := knownAnswers[id]
-					if !ok {
-						continue
+				for {
+					fixedIDs := map[string]bool{}
+					for id := range knownAnswers {
+						fixedIDs[id] = true
 					}
-					fmt.Printf("       [assemble] dropping dict answer %s=%s — it conflicts with the crossings (untrusted for this puzzle)\n", id, ans)
-					delete(knownAnswers, id)
-					if droppedAnswers[id] == nil {
-						droppedAnswers[id] = map[string]bool{}
+					worst := klublotto.KrydsordMostContradictedFixed(slots, answers, fixedIDs)
+					if len(worst) == 0 {
+						break
 					}
-					droppedAnswers[id][ans] = true
-					// Purge the untrusted answer from the slot's candidates.
-					var keep []klublotto.WordCandidate
-					for _, c := range perSlot[id] {
-						if klublotto.NormalizeDanishLetters(c.Answer) != ans {
-							keep = append(keep, c)
+					for _, id := range worst {
+						ans := knownAnswers[id]
+						fmt.Printf("       [assemble] dropping dict answer %s=%s — it conflicts with the crossings (untrusted for this puzzle)\n", id, ans)
+						delete(knownAnswers, id)
+						if droppedAnswers[id] == nil {
+							droppedAnswers[id] = map[string]bool{}
 						}
+						droppedAnswers[id][ans] = true
+						// Purge the untrusted answer from the slot's candidates.
+						var keep []klublotto.WordCandidate
+						for _, c := range perSlot[id] {
+							if klublotto.NormalizeDanishLetters(c.Answer) != ans {
+								keep = append(keep, c)
+							}
+						}
+						perSlot[id] = keep
+						// Remove the forced answer entirely — the crossing words own the
+						// slot's cells now, and the re-validate below checks whether they
+						// already spell a consistent grid (MÅNEFASE: crossings gave N+Æ
+						// = NÆ, the correct alternative to the dropped NY).
+						delete(answers, id)
+						if s, okS := slotByID[id]; okS && s.Length == 1 {
+							cl := cluesByID[id]
+							cl.Clue, cl.IsImage = "", false
+							cluesByID[id] = cl
+							droppedSlots[id] = true
+							fmt.Printf("       [assemble] %s is a 1-letter slot — ceding its cell to the crossing word\n", id)
+						}
+						droppedNow = true
 					}
-					perSlot[id] = keep
-					// Remove the forced answer entirely — the crossing words own the
-					// slot's cells now, and the re-validate below checks whether they
-					// already spell a consistent grid (MÅNEFASE: crossings gave N+Æ
-					// = NÆ, the correct alternative to the dropped NY).
-					delete(answers, id)
-					if s, okS := slotByID[id]; okS && s.Length == 1 {
-						cl := cluesByID[id]
-						cl.Clue, cl.IsImage = "", false
-						cluesByID[id] = cl
-						droppedSlots[id] = true
-						fmt.Printf("       [assemble] %s is a 1-letter slot — ceding its cell to the crossing word\n", id)
-					}
-					droppedNow = true
+					// A crossing that only clashed with a dropped answer may now be
+					// free to take a candidate that fits the remaining ones.
+					fitToKnown(answers)
 				}
 				// The drop alone may fully resolve the grid (the crossing word was
 				// right all along) — re-validate before burning a repair call.
@@ -1880,6 +1919,7 @@ func assembleKrydsordSolutionGrid(ctx context.Context, cfg *config.Config, provi
 						delete(repaired, id) // repair re-proposed a dropped answer — crossings decide
 					}
 				}
+				fitToKnown(repaired)
 				g2, c2 := klublotto.BuildKrydsordGridFromSlotAnswers(data, slots, repaired)
 				chk2 := klublotto.ValidateKrydsordAnswerGrid(data, g2)
 				if chk2.OK && chk2.FilledN == chk2.AnswerN && len(c2) == 0 {
