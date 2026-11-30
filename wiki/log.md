@@ -2263,3 +2263,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-11-30 05:13 UTC] ingest | quiz | Hvad hedder Kasakhstans hovedstad? | outcome=submitted
 
+## [2026-11-30 05:14 UTC] ingest | ordkløver | Category: `Krop og velvære`; answer pattern `8 / 8` | outcome=submitted
+
