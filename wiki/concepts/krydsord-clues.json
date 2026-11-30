@@ -96,6 +96,9 @@
   "57": [
     "LVII"
   ],
+  "601": [
+    "DCI"
+  ],
   "ABBAHIT": [
     "SOS"
   ],
@@ -341,6 +344,9 @@
   ],
   "BEGIVENHED": [
     "EVENT"
+  ],
+  "BEGYNDEREN": [
+    "NOVICEN"
   ],
   "BEGÆRE": [
     "ATTRÅ"
@@ -1168,6 +1174,9 @@
   "EN": [
     "I"
   ],
+  "ENDE": [
+    "POL"
+  ],
   "ENDEN": [
     "AFSLUTNING"
   ],
@@ -1586,7 +1595,8 @@
     "HK"
   ],
   "FORDELE": [
-    "STRØ"
+    "STRØ",
+    "GODER"
   ],
   "FORDOMSFRIE": [
     "TOLERANTE"
@@ -1952,6 +1962,9 @@
   "GAD": [
     "ORKEDE"
   ],
+  "GADE": [
+    "ALLE"
+  ],
   "GADEKUNST": [
     "GAVLMALERI"
   ],
@@ -2248,6 +2261,9 @@
   ],
   "GØS": [
     "ISNEDE"
+  ],
+  "HABITDEL": [
+    "VEST"
   ],
   "HADER": [
     "AFSKYR"
@@ -3745,7 +3761,8 @@
     "JERN",
     "TIN",
     "NYLON",
-    "ULD"
+    "ULD",
+    "AKRYL"
   ],
   "MATROS": [
     "GAST"
@@ -4171,6 +4188,9 @@
   ],
   "OMDØMME": [
     "IMAGE"
+  ],
+  "OMGANG": [
+    "TØRN"
   ],
   "OMRÅDE": [
     "SOGN",
@@ -4852,6 +4872,9 @@
   ],
   "RÅBE": [
     "GALE"
+  ],
+  "RÅBTE": [
+    "SKREG"
   ],
   "RÆKKE": [
     "KØ",
@@ -5833,7 +5856,8 @@
     "EGENT"
   ],
   "SÆT": [
-    "GIB"
+    "GIB",
+    "RYK"
   ],
   "SÆTTEOP": [
     "ØGE"
@@ -6800,6 +6824,9 @@
   "X": [
     "TI"
   ],
+  "YNDIG": [
+    "HENRIVENDE"
+  ],
   "[IMG]ACEOFCLUBS": [
     "ES"
   ],
@@ -7126,6 +7153,9 @@
   "[IMG]FROG": [
     "FRØ"
   ],
+  "[IMG]GARDENGNOME": [
+    "NISSE"
+  ],
   "[IMG]GATE": [
     "LÅGE"
   ],
@@ -7192,6 +7222,9 @@
   ],
   "[IMG]ISLANDWITHPALMTREE": [
     "Ø"
+  ],
+  "[IMG]KEY": [
+    "NØGLE"
   ],
   "[IMG]KEYS": [
     "NØGLER"
