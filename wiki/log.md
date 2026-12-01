@@ -2277,3 +2277,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-01 05:41 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-01 05:41 UTC] ingest | quiz | Hvilken øltype er kendt for sin bitre smag og høje humleindh… | outcome=submitted
+
