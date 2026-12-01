@@ -2273,3 +2273,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-11-30 21:35 UTC] ingest | krydsord | Danish clues-in-squares crossword | outcome=submitted
 
+## [2026-12-01 05:41 UTC] ingest | kædeord | Chain words: trace words through a letter grid (50 points fo… | outcome=submitted
+
