@@ -2279,3 +2279,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-01 05:41 UTC] ingest | quiz | Hvilken øltype er kendt for sin bitre smag og høje humleindh… | outcome=submitted
 
+## [2026-12-01 05:42 UTC] ingest | ordkløver | Category: `Krop og velvære`; answer pattern `3 / 2 / 7`; vis… | outcome=submitted
+
