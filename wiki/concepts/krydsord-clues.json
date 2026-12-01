@@ -467,6 +467,9 @@
   "BEVÆGELIGE": [
     "AGILE"
   ],
+  "BEVÆGELSE": [
+    "VRID"
+  ],
   "BEVÆGES": [
     "RØRES"
   ],
@@ -728,6 +731,9 @@
   ],
   "BUNKE": [
     "LÆS"
+  ],
+  "BUSKADS": [
+    "KRAT"
   ],
   "BUSKEN": [
     "ENEN"
@@ -1431,7 +1437,8 @@
   ],
   "FIGUR": [
     "REKTANGEL",
-    "TIKANT"
+    "TIKANT",
+    "NIKANT"
   ],
   "FIKSE": [
     "ORDNE"
@@ -1528,6 +1535,9 @@
   ],
   "FLOD": [
     "PO"
+  ],
+  "FLOK": [
+    "SVÆRM"
   ],
   "FLYSELSKAB": [
     "SAS"
@@ -3393,6 +3403,9 @@
   "LADE": [
     "DOVNE"
   ],
+  "LAGER": [
+    "ARSENAL"
+  ],
   "LAGRE": [
     "ARSENALER"
   ],
@@ -3769,6 +3782,9 @@
   ],
   "MAVE": [
     "VOM"
+  ],
+  "MED": [
+    "INKLUSIVE"
   ],
   "MEDDELELSE": [
     "BESKED"
@@ -5937,7 +5953,8 @@
     "ET"
   ],
   "TANKE": [
-    "IDE"
+    "IDE",
+    "TEORI"
   ],
   "TANKETOM": [
     "IDELØS"
@@ -7049,6 +7066,9 @@
   "[IMG]COMPUTERMOUSE": [
     "MUS"
   ],
+  "[IMG]COW": [
+    "KO"
+  ],
   "[IMG]CROW": [
     "RAVN"
   ],
@@ -7086,6 +7106,9 @@
   ],
   "[IMG]DIESHOWINGONE": [
     "ENER"
+  ],
+  "[IMG]DOMINOES": [
+    "DOMINO"
   ],
   "[IMG]DOMINOTILE": [
     "ENER"
@@ -7688,6 +7711,9 @@
   ],
   "[IMG]WOODENBARREL": [
     "TØNDE"
+  ],
+  "[IMG]WOODENGATE": [
+    "LÅGE"
   ],
   "[IMG]YARNBALL": [
     "GARN"
