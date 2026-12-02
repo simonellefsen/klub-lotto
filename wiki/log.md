@@ -2295,3 +2295,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-02 05:46 UTC] ingest | ordkløver | Category: `Kunstner`; answer pattern `6 / 11` | outcome=submitted
 
+## [2026-12-02 05:48 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
