@@ -2291,3 +2291,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-02 05:46 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-02 05:46 UTC] ingest | quiz | Hvilken jysk by er Danmarks næststørste? | outcome=submitted
+
