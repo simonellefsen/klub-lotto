@@ -133,6 +133,9 @@
   "AFGØRELSE": [
     "DOM"
   ],
+  "AFKOM": [
+    "YNGEL"
+  ],
   "AFSLAG": [
     "NEJ"
   ],
@@ -687,6 +690,9 @@
     "RI",
     "SY"
   ],
+  "BROM": [
+    "BR"
+  ],
   "BRUGBAR": [
     "EGNET"
   ],
@@ -1041,6 +1047,9 @@
   "DYGTIG": [
     "GOD"
   ],
+  "DYGTIGE": [
+    "GODE"
+  ],
   "DYR": [
     "KO",
     "SO",
@@ -1323,7 +1332,8 @@
     "SMED",
     "BAGER",
     "MURER",
-    "GLARMESTER"
+    "GLARMESTER",
+    "JORDEMODER"
   ],
   "FAGUDTRYK": [
     "TERM"
@@ -1510,7 +1520,8 @@
     "UVEN"
   ],
   "FJOLLET": [
-    "DUM"
+    "DUM",
+    "DUMT"
   ],
   "FJOLS": [
     "FÆ"
@@ -1522,7 +1533,8 @@
     "LUE"
   ],
   "FLAMMER": [
-    "ILD"
+    "ILD",
+    "LUER"
   ],
   "FLASKE": [
     "SIFON"
@@ -1719,6 +1731,9 @@
   ],
   "FORTIDEN": [
     "PT"
+  ],
+  "FORTRIN": [
+    "DYD"
   ],
   "FORTRYDER": [
     "ANGRER"
@@ -2102,6 +2117,9 @@
   ],
   "GNAVEDE": [
     "BED"
+  ],
+  "GNAVER": [
+    "JORDEGERN"
   ],
   "GO": [
     "PEP"
@@ -3479,6 +3497,9 @@
     "FRI",
     "UBESAT"
   ],
+  "LEDNING": [
+    "ELKABEL"
+  ],
   "LEGEME": [
     "KROP"
   ],
@@ -3851,6 +3872,9 @@
   ],
   "MIDTERLINJE": [
     "AKSE"
+  ],
+  "MIKSE": [
+    "BLENDE"
   ],
   "MILLIMETER": [
     "MM"
@@ -4605,6 +4629,9 @@
   ],
   "PRÆSTEDRAGT": [
     "ORNAT"
+  ],
+  "PRÆSTERE": [
+    "YDE"
   ],
   "PRØVE": [
     "TEST"
@@ -6784,6 +6811,9 @@
   ],
   "VÆG": [
     "MUR"
+  ],
+  "VÆGGE": [
+    "MURE"
   ],
   "VÆGTENHED": [
     "LOD",
