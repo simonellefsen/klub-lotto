@@ -2309,3 +2309,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-03 05:51 UTC] ingest | ordkløver | Category: `"Bygningsværk"`; answer pattern `7 / 6` | outcome=submitted
 
+## [2026-12-03 05:52 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
