@@ -43,6 +43,14 @@ const (
 	// does use "dagens kædeord" with a space; this is the overview's own link.
 	KaedeordURL = "https://danskespil.dk/klublotto/dagens%20k%C3%A6deord"
 
+	// KuglejagtenURL is the parent Danske Spil page for Kuglejagten (new
+	// 2026-12). A full load of it lands on the overview; OpenKuglejagten then
+	// follows the overview's link.
+	KuglejagtenURL = "https://danskespil.dk/klublotto/dagens-kuglejagten"
+
+	// SpilOgQuizURL is the Spil & Quiz overview that links every daily game.
+	SpilOgQuizURL = "https://danskespil.dk/klublotto/spil-og-quiz"
+
 	// GameIframe is the CSS selector for the embedded immerspiele game iframe —
 	// the cross-origin OOPIF every Klub Lotto game runs inside. Centralised here
 	// so a class rename is a one-line change. See EnterGameFrame / LeaveFrame.

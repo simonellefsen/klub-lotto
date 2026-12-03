@@ -85,6 +85,8 @@ func main() {
 		err = runBlok(ctx, args)
 	case "kaedeord":
 		err = runKaedeord(ctx, args)
+	case "kuglejagten":
+		err = runKuglejagten(ctx, args)
 	case "wiki":
 		err = runWiki(ctx, args)
 	case "ledger":
@@ -126,6 +128,7 @@ Usage:
                    (note: bare krydsord does real solve+submit by design per spec; --dry-run guards submit; differs from sudoku siblings)
   klub-lotto blok      [--headless] [--goal N] [--max-steps N]  play Dagens Blok for Blok (pixel perception + lookahead solver; plays to game-over by default)
   klub-lotto kaedeord  [--headless] [--dry-run] [--beam N] [--budget D]  play Dagens Kædeord (beam search over the game's own word list; clears the board when it can)
+  klub-lotto kuglejagten [--headless] [--dry-run] [--samples N] [--budget D]  play Dagens Kuglejagten (Monte Carlo planner on the visible board; 40 taps)
   klub-lotto wiki ingest --file <path>
   klub-lotto wiki import-db --dsn <postgres-url> [--wiki <dir>]
   klub-lotto wiki query "<question>"

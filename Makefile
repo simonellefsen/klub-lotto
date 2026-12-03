@@ -60,7 +60,7 @@ ORDKNUDE_PROVIDER_FLAG := --provider "$(ORDKNUDE_MODEL)"
 ORDKNUDE_VISION_MODEL := $(or $(VISION_MODEL),~google/gemini-pro-latest)
 ORDKNUDE_ENV := OPENROUTER_VISION_MODEL=$(ORDKNUDE_VISION_MODEL) $(LOCAL_BROWSER_ENV)
 
-.PHONY: help build vet test check doctor login quiz quiz-dry sudoku sudoku-dry ordkloever ordkloever-dry ordkloever-extract ordkloever-probe ordknude ordknude-dry ordknude-extract krydsord krydsord-dry krydsord-graph krydsord-solve krydsord-solve-dry blok kaedeord kaedeord-dry wiki-query wiki-lint sync clean reset \
+.PHONY: help build vet test check doctor login quiz quiz-dry sudoku sudoku-dry ordkloever ordkloever-dry ordkloever-extract ordkloever-probe ordknude ordknude-dry ordknude-extract krydsord krydsord-dry krydsord-graph krydsord-solve krydsord-solve-dry blok kaedeord kaedeord-dry kuglejagten kuglejagten-dry wiki-query wiki-lint sync clean reset \
         image deploy k8s-up k8s-down k8s-logs port-forward db-shell ui-url tidy \
         db-up db-down db-import db-port-forward
 
@@ -89,6 +89,8 @@ help:
 	@echo "make blok        — play today's Blok for Blok to game-over, maximising score (native Go: pixel perception + lookahead solver). GOAL=<n> to stop early at a score (e.g. GOAL=200 to just earn the lod)"
 	@echo "make kaedeord    — play today's Kædeord (native Go: beam search over the game's own word list, real clicks, board checked after every word; clears the board for +100 when it can)"
 	@echo "make kaedeord-dry — read today's Kædeord board and print the plan; plays nothing"
+	@echo "make kuglejagten — play today's Kuglejagten (native Go: Monte Carlo planner on the visible board, real clicks, every tap checked; 40 taps to reach the target)"
+	@echo "make kuglejagten-dry — read today's Kuglejagten board and rank the first tap; starts nothing"
 	@echo "make wiki-query Q='...'  — search the wiki via qmd (or grep)"
 	@echo "make sync        — commit wiki/doc changes and push to origin"
 	@echo "make park        — unload the danskespil tab (→ about:blank) when done for the day, keeping the session; stops the heavy page wedging Chrome overnight"
@@ -268,6 +270,19 @@ kaedeord-dry: $(BIN)
 
 kaedeord: $(BIN)
 	$(LOCAL_BROWSER_ENV) $(BIN) kaedeord
+	@bash scripts/sync.sh
+
+# Kuglejagten: tap groups of touching same-coloured lotto balls; a tap scores
+# the numbers' sum (doubled with a gold ball) and the columns refill from the
+# top. 40 taps to reach the day's target. Native Go (internal/klublotto/
+# kuglejagten*.go): the board is read from the game's accessible grid, and each
+# tap is chosen by Monte Carlo playouts over random refills — the game's seed
+# is not used. kuglejagten-dry ranks the first tap without starting the game.
+kuglejagten-dry: $(BIN)
+	$(LOCAL_BROWSER_ENV) $(BIN) kuglejagten --dry-run
+
+kuglejagten: $(BIN)
+	$(LOCAL_BROWSER_ENV) $(BIN) kuglejagten
 	@bash scripts/sync.sh
 
 wiki-query: $(BIN)
