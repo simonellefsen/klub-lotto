@@ -1385,6 +1385,9 @@
     "UBÅDE",
     "FISKERBÅDE"
   ],
+  "FARTØJET": [
+    "UBÅDEN"
+  ],
   "FARVAND": [
     "LIMFJORDEN"
   ],
@@ -1405,7 +1408,8 @@
     "UROKKELIGE"
   ],
   "FASTFOOD": [
-    "BURGER"
+    "BURGER",
+    "BURGERE"
   ],
   "FATTIG": [
     "ARM"
@@ -1895,7 +1899,8 @@
     "SKADE",
     "ISLOM",
     "LÆRKE",
-    "RYPE"
+    "RYPE",
+    "UGLE"
   ],
   "FUGLE": [
     "ØRNE",
@@ -3097,7 +3102,8 @@
   ],
   "KLUB": [
     "LIGA",
-    "OB"
+    "OB",
+    "AB"
   ],
   "KLUDE": [
     "LASER"
@@ -3351,7 +3357,8 @@
     "ENORM"
   ],
   "KÆP": [
-    "STOK"
+    "STOK",
+    "STAV"
   ],
   "KÆPHØJ": [
     "KRY"
@@ -3900,6 +3907,9 @@
   ],
   "MODERNE": [
     "IN"
+  ],
+  "MODSTANDER": [
+    "RIVAL"
   ],
   "MODTAGER": [
     "RADIO",
@@ -4526,7 +4536,8 @@
     "EFEU",
     "URT",
     "ANIS",
-    "YUCCAPALME"
+    "YUCCAPALME",
+    "MAJS"
   ],
   "PLANTEDEL": [
     "AKS",
@@ -4536,6 +4547,9 @@
     "ROD",
     "STRÅ",
     "STILK"
+  ],
+  "PLANTER": [
+    "ALOER"
   ],
   "PLAYINGCARD": [
     "TREER"
@@ -4866,6 +4880,9 @@
   "RODET": [
     "UREDT"
   ],
+  "RODFRUGT": [
+    "KINARADISE"
+  ],
   "ROGN": [
     "ÆG"
   ],
@@ -4954,6 +4971,9 @@
   ],
   "SALEN": [
     "ETAGEN"
+  ],
+  "SAMMENSÆTTE": [
+    "KOMPONERE"
   ],
   "SAMSTEMMENDE": [
     "ENIGT"
@@ -6602,6 +6622,9 @@
   "VED": [
     "ANER"
   ],
+  "VEDKOMME": [
+    "RAGE"
+  ],
   "VEDRØRE": [
     "ANGÅ"
   ],
@@ -6894,6 +6917,9 @@
   ],
   "[IMG]ANCHOR": [
     "ANKER"
+  ],
+  "[IMG]ANGELBLOWINGTRUMPET": [
+    "ENGEL"
   ],
   "[IMG]ANGELPLAYINGTRUMPET": [
     "ENGEL"
