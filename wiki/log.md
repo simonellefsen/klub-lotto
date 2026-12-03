@@ -2307,3 +2307,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-03 05:50 UTC] ingest | quiz | Hvad betyder det spanske ord 'biblioteca' på dansk? | outcome=submitted
 
+## [2026-12-03 05:51 UTC] ingest | ordkløver | Category: `"Bygningsværk"`; answer pattern `7 / 6` | outcome=submitted
+
