@@ -2305,3 +2305,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-03 05:49 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-03 05:50 UTC] ingest | quiz | Hvad betyder det spanske ord 'biblioteca' på dansk? | outcome=submitted
+
