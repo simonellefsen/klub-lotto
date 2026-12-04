@@ -2323,3 +2323,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-04 05:48 UTC] ingest | quiz | Hvad var kodenavnet for den overordnede allierede operation,… | outcome=submitted
 
+## [2026-12-04 05:49 UTC] ingest | ordkløver | Category: `Begivenhed`; answer pattern `5 / 7` | outcome=submitted
+
