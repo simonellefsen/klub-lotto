@@ -2321,3 +2321,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-04 05:48 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-04 05:48 UTC] ingest | quiz | Hvad var kodenavnet for den overordnede allierede operation,… | outcome=submitted
+
