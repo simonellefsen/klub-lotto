@@ -963,6 +963,9 @@
   "DIVIDERE": [
     "DELE"
   ],
+  "DIVIDEREDE": [
+    "DELTE"
+  ],
   "DIVIDERET": [
     "DELT"
   ],
@@ -1800,7 +1803,8 @@
   ],
   "FRI": [
     "LEDIG",
-    "LØS"
+    "LØS",
+    "LØSSLUPPEN"
   ],
   "FRIE": [
     "LEDIGE"
@@ -3105,6 +3109,9 @@
     "OB",
     "AB"
   ],
+  "KLUD": [
+    "LAS"
+  ],
   "KLUDE": [
     "LASER"
   ],
@@ -3178,6 +3185,9 @@
   "KORNBUNDT": [
     "NEG"
   ],
+  "KORNRUM": [
+    "LOER"
+  ],
   "KORNSORT": [
     "RUG"
   ],
@@ -3211,7 +3221,8 @@
     "ESSET"
   ],
   "KORTKULØR": [
-    "KLØR"
+    "KLØR",
+    "SPAR"
   ],
   "KORTSPIL": [
     "UNO"
@@ -3817,6 +3828,9 @@
   "MEDDELELSE": [
     "BESKED"
   ],
+  "MEDER": [
+    "FISKER"
+  ],
   "MEDET": [
     "PLUDSELIG"
   ],
@@ -4046,7 +4060,8 @@
     "BÆNK",
     "PLANKEBORD",
     "SOFA",
-    "SKAB"
+    "SKAB",
+    "LÆDERSOFA"
   ],
   "MØBLER": [
     "LÆNESTOLE",
@@ -4342,7 +4357,8 @@
   "OST": [
     "BRIE",
     "GORGONZOLA",
-    "ESROM"
+    "ESROM",
+    "ELBO"
   ],
   "OVENIKØBET": [
     "ENDDA"
@@ -4993,6 +5009,9 @@
   "SANGER": [
     "TENOR"
   ],
+  "SATOP": [
+    "ØGET"
+  ],
   "SATTEISTEDET": [
     "ERSTATTEDE"
   ],
@@ -5057,7 +5076,8 @@
     "ENKEL"
   ],
   "SIND": [
-    "NATUR"
+    "NATUR",
+    "PSYKE"
   ],
   "SINGLE": [
     "ALENE",
@@ -5319,6 +5339,9 @@
   "SLUDRE": [
     "ÆVLE"
   ],
+  "SLURK": [
+    "TÅR"
+  ],
   "SLUTTE": [
     "ENDE"
   ],
@@ -5435,6 +5458,9 @@
   ],
   "SNUPPEDE": [
     "TOG"
+  ],
+  "SNYDE": [
+    "NARRE"
   ],
   "SNYLTE": [
     "NASSE"
@@ -5928,6 +5954,9 @@
   "SÆTTEROP": [
     "ØGER"
   ],
+  "SÆTTERPRISPÅ": [
+    "NYDER"
+  ],
   "SØDEMIDDEL": [
     "ROESUKKER",
     "DRUESUKKER",
@@ -6367,6 +6396,9 @@
   ],
   "TÅGEN": [
     "GUSEN"
+  ],
+  "TÅRN": [
+    "SPIR"
   ],
   "TÆNDT": [
     "ON"
@@ -7039,7 +7071,8 @@
     "KAMERA"
   ],
   "[IMG]CAMPFIRE": [
-    "ILD"
+    "ILD",
+    "BÅL"
   ],
   "[IMG]CANDLE": [
     "LYS"
@@ -7713,6 +7746,9 @@
   ],
   "[IMG]TWOBLACKDICE": [
     "ENERE"
+  ],
+  "[IMG]TWOCHAIRS": [
+    "STOLE"
   ],
   "[IMG]TWOPEARS": [
     "PÆRER"
