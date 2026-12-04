@@ -2317,3 +2317,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-03 06:07 UTC] ingest | kuglejagten | Reach 4200 points in 40 taps (same-colour ball groups) | outcome=submitted
 
+## [2026-12-04 05:48 UTC] ingest | kædeord | Chain words: trace words through a letter grid (50 points fo… | outcome=submitted
+
