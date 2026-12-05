@@ -383,7 +383,8 @@
     "TØNDE",
     "URTEPOTTE",
     "KEDEL",
-    "EGEFAD"
+    "EGEFAD",
+    "MALERBØTTE"
   ],
   "BEHOLDERE": [
     "TØNDER",
@@ -396,6 +397,9 @@
   ],
   "BELGIEN": [
     "B"
+  ],
+  "BELÆGNING": [
+    "GRUS"
   ],
   "BEMÆRK": [
     "NB",
@@ -1224,7 +1228,8 @@
   ],
   "ENGELSKTITEL": [
     "SIR",
-    "EARL"
+    "EARL",
+    "DAME"
   ],
   "ENILONDON": [
     "ONE"
@@ -2467,7 +2472,8 @@
     "FLIG"
   ],
   "HOLD": [
-    "SJAK"
+    "SJAK",
+    "TEAM"
   ],
   "HOLDE": [
     "VARE"
@@ -4227,6 +4233,9 @@
   "NÆSTER": [
     "RIER"
   ],
+  "NØDRÅB": [
+    "SOS"
+  ],
   "NØJAGTIG": [
     "EKSAKT"
   ],
@@ -4616,6 +4625,9 @@
   "PRESENT": [
     "GAVE"
   ],
+  "PRESSE": [
+    "NØDE"
+  ],
   "PRESSEDE": [
     "NØDTE"
   ],
@@ -4830,6 +4842,9 @@
   "RENSEMIDDEL": [
     "SÆBE"
   ],
+  "RESERVERE": [
+    "BOOKE"
+  ],
   "RESPIRERE": [
     "ÅNDE"
   ],
@@ -5001,7 +5016,8 @@
     "SKAM"
   ],
   "SANG": [
-    "ARIE"
+    "ARIE",
+    "LIED"
   ],
   "SANGE": [
     "ARIER"
@@ -5544,6 +5560,9 @@
   "SPILDES": [
     "ØDES"
   ],
+  "SPILDTE": [
+    "ØDEDE"
+  ],
   "SPILLEBY": [
     "RENO"
   ],
@@ -5634,7 +5653,8 @@
     "IRSK",
     "TYSK",
     "URDU",
-    "ITALIENSK"
+    "ITALIENSK",
+    "THAI"
   ],
   "SPRÆNGSTOF": [
     "TNT"
@@ -6333,7 +6353,8 @@
     "ASPE",
     "ELME",
     "ESPE",
-    "EGE"
+    "EGE",
+    "ELLE"
   ],
   "TRÆET": [
     "ESPEN",
@@ -7749,6 +7770,9 @@
   ],
   "[IMG]TWOCHAIRS": [
     "STOLE"
+  ],
+  "[IMG]TWOKNITTEDHATS": [
+    "HUER"
   ],
   "[IMG]TWOPEARS": [
     "PÆRER"
