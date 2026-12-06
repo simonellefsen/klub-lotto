@@ -2359,3 +2359,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-06 12:55 UTC] ingest | ordkløver | Category: `Film og tv`; answer pattern `6 / 5` | outcome=submitted
 
+## [2026-12-06 12:56 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
