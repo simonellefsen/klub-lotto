@@ -2039,6 +2039,9 @@
   "GEMMESTED": [
     "ARKIV"
   ],
+  "GEMYTLIG": [
+    "LUN"
+  ],
   "GENEREL": [
     "ALMEN"
   ],
@@ -2096,6 +2099,9 @@
     "YDE",
     "OVERRÆKKE"
   ],
+  "GIVER": [
+    "DONOR"
+  ],
   "GIVES": [
     "YDES"
   ],
@@ -2152,6 +2158,9 @@
   ],
   "GODT": [
     "VEL"
+  ],
+  "GODTBRUGTE": [
+    "NEDSLIDTE"
   ],
   "GODTSLAG": [
     "ES"
@@ -2764,6 +2773,9 @@
   "INDHENTER": [
     "NÅR"
   ],
+  "INDLEDNING": [
+    "INTRO"
+  ],
   "INDLEDTE": [
     "ÅBNEDE"
   ],
@@ -3168,6 +3180,9 @@
   ],
   "KOMFORTABEL": [
     "BEKVEM"
+  ],
+  "KOMPETENT": [
+    "DREVENT"
   ],
   "KONGEDØMME": [
     "UK"
@@ -3723,7 +3738,8 @@
     "ILEDE"
   ],
   "LØBE": [
-    "SPÆNE"
+    "SPÆNE",
+    "RENDE"
   ],
   "LØBERUNDT": [
     "CIRKULERE"
@@ -5091,6 +5107,9 @@
   "SIMPEL": [
     "ENKEL"
   ],
+  "SIMPELT": [
+    "ENKELT"
+  ],
   "SIND": [
     "NATUR",
     "PSYKE"
@@ -6198,7 +6217,8 @@
     "ZAR",
     "JARL",
     "NAVN",
-    "REKTOR"
+    "REKTOR",
+    "GREVE"
   ],
   "TITELFORK": [
     "HR"
@@ -6517,6 +6537,9 @@
   ],
   "UDSTRÅLING": [
     "AURA"
+  ],
+  "UDSTRÅLINGEN": [
+    "AURAEN"
   ],
   "UDSTÅ": [
     "SONE"
@@ -7176,6 +7199,9 @@
   "[IMG]COMPUTERMOUSE": [
     "MUS"
   ],
+  "[IMG]COOKINGPOT": [
+    "GRYDE"
+  ],
   "[IMG]COW": [
     "KO"
   ],
@@ -7340,6 +7366,9 @@
   ],
   "[IMG]HAT": [
     "HAT"
+  ],
+  "[IMG]HEN": [
+    "HØNE"
   ],
   "[IMG]HOOK": [
     "KROG"
@@ -7856,7 +7885,8 @@
     "SKROG"
   ],
   "ÆDELSTEN": [
-    "JUVEL"
+    "JUVEL",
+    "DIAMANT"
   ],
   "ÆG": [
     "ROGN"
