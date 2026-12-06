@@ -2357,3 +2357,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-06 12:54 UTC] ingest | quiz | Hvilken dansk tv-serie foregår på et hotel i 1920’erne og 19… | outcome=submitted
 
+## [2026-12-06 12:55 UTC] ingest | ordkløver | Category: `Film og tv`; answer pattern `6 / 5` | outcome=submitted
+
