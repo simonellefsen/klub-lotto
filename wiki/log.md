@@ -2373,3 +2373,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-07 05:42 UTC] ingest | quiz | Hvilket brætspil spilles på et bræt med 64 felter og 32 brik… | outcome=submitted
 
+## [2026-12-07 05:43 UTC] ingest | ordkløver | Category: `Hus og have`; answer pattern `10 / 6` | outcome=submitted
+
