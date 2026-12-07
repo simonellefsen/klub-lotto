@@ -236,7 +236,8 @@
     "BRØDRISTER",
     "NODER",
     "KVÆRN",
-    "LOG"
+    "LOG",
+    "TELEFON"
   ],
   "APPEL": [
     "BØN"
@@ -1369,6 +1370,9 @@
   "FANGER": [
     "GRIBER"
   ],
+  "FANGET": [
+    "OPSNAPPET"
+  ],
   "FANTASERER": [
     "DAGDRØMMER"
   ],
@@ -1619,6 +1623,9 @@
   "FORBLØFFE": [
     "UNDRE"
   ],
+  "FORBLØFFER": [
+    "UNDRER"
+  ],
   "FORBUD": [
     "VETO"
   ],
@@ -1668,6 +1675,9 @@
   ],
   "FORKLARING": [
     "ALIBI"
+  ],
+  "FORKØLETUDBRUD": [
+    "ATJU"
   ],
   "FORLANGENDE": [
     "KRAV"
@@ -3274,6 +3284,9 @@
   "KRAFTIGE": [
     "FEDE"
   ],
+  "KRAM": [
+    "OMFAVNELSE"
+  ],
   "KREBS": [
     "RUR"
   ],
@@ -3634,6 +3647,9 @@
   ],
   "LINE": [
     "SNOR"
+  ],
+  "LINER": [
+    "SNORE"
   ],
   "LIRER": [
     "REMSER"
@@ -4227,7 +4243,8 @@
     "KØN"
   ],
   "NYDELIGE": [
-    "NETTE"
+    "NETTE",
+    "NOBLE"
   ],
   "NYHEDSKILDE": [
     "RB",
@@ -5300,6 +5317,9 @@
   "SKØN": [
     "HERLIG"
   ],
+  "SKØNT": [
+    "OMEND"
+  ],
   "SKØNÅND": [
     "ÆSTET"
   ],
@@ -5376,6 +5396,9 @@
   ],
   "SLURK": [
     "TÅR"
+  ],
+  "SLUTNINGEN": [
+    "ENDEN"
   ],
   "SLUTTE": [
     "ENDE"
@@ -6145,6 +6168,9 @@
     "EPOKE",
     "EPOKER"
   ],
+  "TIGGE": [
+    "BETLE"
+  ],
   "TIL": [
     "A"
   ],
@@ -6318,6 +6344,9 @@
   ],
   "TRICK": [
     "KNEB"
+  ],
+  "TRILLE": [
+    "RULLE"
   ],
   "TRIST": [
     "KED"
@@ -6947,6 +6976,9 @@
   "VÆRKSTEDET": [
     "ATELIERET"
   ],
+  "VÆRTSHUS": [
+    "KRO"
+  ],
   "VÆSEN": [
     "FE",
     "NISSE",
@@ -7318,6 +7350,9 @@
   "[IMG]GATE": [
     "LÅGE"
   ],
+  "[IMG]GIFTBOX": [
+    "GAVE"
+  ],
   "[IMG]GLASSES": [
     "BRILLER"
   ],
@@ -7507,6 +7542,9 @@
   ],
   "[IMG]PAINTCAN": [
     "MALING"
+  ],
+  "[IMG]PAINTSPLAT": [
+    "PLET"
   ],
   "[IMG]PALMTREE": [
     "PALME"
