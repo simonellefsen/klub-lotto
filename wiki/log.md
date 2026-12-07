@@ -2375,3 +2375,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-07 05:43 UTC] ingest | ordkløver | Category: `Hus og have`; answer pattern `10 / 6` | outcome=submitted
 
+## [2026-12-07 05:44 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
