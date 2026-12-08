@@ -2391,3 +2391,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-08 05:50 UTC] ingest | ordkløver | Category: `Transportmiddel`; answer pattern `4 / 6` | outcome=submitted
 
+## [2026-12-08 05:51 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
