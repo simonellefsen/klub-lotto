@@ -2387,3 +2387,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-08 05:49 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-08 05:49 UTC] ingest | quiz | Hvem spillede hovedrollen som Forrest Gump? | outcome=submitted
+
