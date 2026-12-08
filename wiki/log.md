@@ -2389,3 +2389,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-08 05:49 UTC] ingest | quiz | Hvem spillede hovedrollen som Forrest Gump? | outcome=submitted
 
+## [2026-12-08 05:50 UTC] ingest | ordkløver | Category: `Transportmiddel`; answer pattern `4 / 6` | outcome=submitted
+
