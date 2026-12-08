@@ -349,6 +349,9 @@
   "BEGIVENHED": [
     "EVENT"
   ],
+  "BEGYNDE": [
+    "STARTE"
+  ],
   "BEGYNDEREN": [
     "NOVICEN"
   ],
@@ -1114,7 +1117,8 @@
     "TAPIR",
     "LØVER",
     "INSEKT",
-    "ORNE"
+    "ORNE",
+    "KVIE"
   ],
   "DYRELIV": [
     "FAUNA"
@@ -1535,6 +1539,9 @@
     "ÆRKERIVAL",
     "UVEN"
   ],
+  "FJERNEDE": [
+    "AFREV"
+  ],
   "FJOLLET": [
     "DUM",
     "DUMT"
@@ -1647,6 +1654,9 @@
   ],
   "FORDÆRVEDE": [
     "RÅDNE"
+  ],
+  "FORDÆRVET": [
+    "ORET"
   ],
   "FOREDRAG": [
     "TALE"
@@ -2025,7 +2035,8 @@
     "RED"
   ],
   "GAMMEL": [
-    "GL"
+    "GL",
+    "ANTIK"
   ],
   "GAMMELDAGS": [
     "YT"
@@ -3441,7 +3452,8 @@
     "KAGERULLER",
     "ELOVN",
     "TRAGTE",
-    "ELKEDEL"
+    "ELKEDEL",
+    "PALETKNIV"
   ],
   "KØKKENUDSTYRET": [
     "OVNEN"
@@ -3957,6 +3969,9 @@
   "MISUNDELSE": [
     "NAG"
   ],
+  "MITTEN": [
+    "VANTE"
+  ],
   "MODERNE": [
     "IN"
   ],
@@ -4152,6 +4167,9 @@
   "NAVNGIVET": [
     "DØBT"
   ],
+  "NAVNLIG": [
+    "ISÆR"
+  ],
   "NEDBØR": [
     "SNE"
   ],
@@ -4345,7 +4363,8 @@
     "ADLET"
   ],
   "OPLYSNINGER": [
-    "INFO"
+    "INFO",
+    "DATA"
   ],
   "OPREGNET": [
     "TALT"
@@ -4470,6 +4489,9 @@
   "PAPEGØJE": [
     "ARA",
     "KEA"
+  ],
+  "PAPEGØJER": [
+    "ARAER"
   ],
   "PAR": [
     "DUO",
@@ -4868,6 +4890,9 @@
   ],
   "REMSE": [
     "LIRE"
+  ],
+  "REMSET": [
+    "LIRET"
   ],
   "RENDER": [
     "LØBER"
@@ -6300,7 +6325,8 @@
   ],
   "TONEN": [
     "EET",
-    "AET"
+    "AET",
+    "REET"
   ],
   "TONER": [
     "EER",
@@ -6424,6 +6450,9 @@
   "TRÆT": [
     "DØSIG",
     "UDKØRT"
+  ],
+  "TUD": [
+    "NÆSE"
   ],
   "TURDE": [
     "VOVE"
@@ -7963,6 +7992,9 @@
   ],
   "ØJNE": [
     "SE"
+  ],
+  "ØJNER": [
+    "SER"
   ],
   "ØLSORT": [
     "ALE"
