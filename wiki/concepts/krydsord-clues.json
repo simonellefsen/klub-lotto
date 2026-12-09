@@ -96,6 +96,9 @@
   "57": [
     "LVII"
   ],
+  "600": [
+    "DC"
+  ],
   "601": [
     "DCI"
   ],
@@ -285,6 +288,9 @@
     "CROISSANT",
     "KAGE",
     "SNEGLE"
+  ],
+  "BAGVÆRKET": [
+    "RUGBRØDET"
   ],
   "BAKKEDRAG": [
     "ÅS"
@@ -1661,6 +1667,9 @@
   "FOREDRAG": [
     "TALE"
   ],
+  "FOREKOMME": [
+    "SKE"
+  ],
   "FOREKOMMET": [
     "SKET"
   ],
@@ -1929,7 +1938,8 @@
     "ISLOM",
     "LÆRKE",
     "RYPE",
-    "UGLE"
+    "UGLE",
+    "HØNE"
   ],
   "FUGLE": [
     "ØRNE",
@@ -1950,7 +1960,8 @@
     "ALKEN"
   ],
   "FUPPE": [
-    "NARRE"
+    "NARRE",
+    "SNYDE"
   ],
   "FURE": [
     "KEL"
@@ -3527,6 +3538,9 @@
   "LARMENDE": [
     "HØJRØSTET"
   ],
+  "LAST": [
+    "UVANE"
+  ],
   "LATTER": [
     "GRIN"
   ],
@@ -4392,6 +4406,9 @@
   "ORD": [
     "GLOSE"
   ],
+  "ORDEN": [
+    "RIDDERKORS"
+  ],
   "ORDFLOM": [
     "SVADA"
   ],
@@ -4874,7 +4891,8 @@
     "FORVENTER"
   ],
   "REJSE": [
-    "ODYSSE"
+    "ODYSSE",
+    "SAFARI"
   ],
   "REJSEDEL": [
     "UDTUR"
@@ -4971,6 +4989,9 @@
   ],
   "RODFRUGT": [
     "KINARADISE"
+  ],
+  "RODPLANTE": [
+    "INGEFÆR"
   ],
   "ROGN": [
     "ÆG"
@@ -5778,6 +5799,9 @@
     "SIT",
     "SOM"
   ],
+  "STEGT": [
+    "BRASET"
+  ],
   "STEMME": [
     "ALT",
     "BAS"
@@ -6238,6 +6262,9 @@
   "TILRETTELAGDE": [
     "TIMEDE"
   ],
+  "TILRÅB": [
+    "ENIG"
+  ],
   "TILSATTE": [
     "IRØRTE"
   ],
@@ -6316,7 +6343,8 @@
     "DO",
     "LA",
     "EIS",
-    "AIS"
+    "AIS",
+    "GES"
   ],
   "TONEART": [
     "EDUR",
@@ -6614,6 +6642,9 @@
   "UDVALG": [
     "NÆVN"
   ],
+  "UDVENDIGE": [
+    "YDRE"
+  ],
   "UHYRE": [
     "DRAGE"
   ],
@@ -6632,6 +6663,9 @@
   ],
   "ULME": [
     "GÆRE"
+  ],
+  "ULMER": [
+    "GÆRER"
   ],
   "ULMET": [
     "GÆRET"
@@ -6661,6 +6695,9 @@
     "LAM",
     "KID",
     "FØL"
+  ],
+  "UNGER": [
+    "KALVE"
   ],
   "UNIKUM": [
     "ENER"
@@ -6959,6 +6996,9 @@
   ],
   "VÅBEN": [
     "BUE"
+  ],
+  "VÅDOMRÅDER": [
+    "ØHAVE"
   ],
   "VÅGEN": [
     "KVIK"
@@ -7346,6 +7386,9 @@
   "[IMG]FENCE": [
     "HEGN"
   ],
+  "[IMG]FISHHOOK": [
+    "KROG"
+  ],
   "[IMG]FISHINGHOOK": [
     "KROG"
   ],
@@ -7427,6 +7470,9 @@
   ],
   "[IMG]HANDBAG": [
     "TASKE"
+  ],
+  "[IMG]HANDSAW": [
+    "SAV"
   ],
   "[IMG]HAT": [
     "HAT"
