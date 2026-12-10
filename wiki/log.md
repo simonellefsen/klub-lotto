@@ -2419,3 +2419,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-10 05:17 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-10 05:17 UTC] ingest | quiz | Hvilken linje markerer overgangen mellem to kalenderdage? | outcome=submitted
+
