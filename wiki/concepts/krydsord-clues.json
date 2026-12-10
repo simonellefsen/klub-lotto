@@ -881,7 +881,8 @@
   ],
   "CYKELUDSTYR": [
     "GEAR",
-    "LÅS"
+    "LÅS",
+    "STØTTEBEN"
   ],
   "DA": [
     "IDET"
@@ -1959,6 +1960,9 @@
     "UGLEN",
     "ALKEN"
   ],
+  "FUNGERE": [
+    "DU"
+  ],
   "FUPPE": [
     "NARRE",
     "SNYDE"
@@ -2986,6 +2990,9 @@
   "JÆVNE": [
     "LIERE",
     "EGALE"
+  ],
+  "JÆVNER": [
+    "LIERER"
   ],
   "JÆVNT": [
     "EGALT"
@@ -4224,11 +4231,17 @@
     "LAG",
     "TRIN"
   ],
+  "NOBILITERE": [
+    "ADLE"
+  ],
   "NOBLE": [
     "ÆDLE"
   ],
   "NOPRET": [
     "RU"
+  ],
+  "NOR": [
+    "PUS"
   ],
   "NORD": [
     "N"
@@ -4873,7 +4886,9 @@
     "SAV",
     "SPADE",
     "ØLOPLUKKER",
-    "TESKE"
+    "TESKE",
+    "KNIV",
+    "TEN"
   ],
   "REDSKABER": [
     "ØKSER",
@@ -6450,7 +6465,8 @@
     "BØG",
     "PIL",
     "ASP",
-    "GRAN"
+    "GRAN",
+    "PALME"
   ],
   "TRÆER": [
     "ASPE",
@@ -6468,6 +6484,9 @@
   ],
   "TRÆNE": [
     "ØVE"
+  ],
+  "TRÆNEDE": [
+    "ØVEDE"
   ],
   "TRÆNER": [
     "INSTRUKTØR"
@@ -6697,7 +6716,8 @@
     "FØL"
   ],
   "UNGER": [
-    "KALVE"
+    "KALVE",
+    "BØRN"
   ],
   "UNIKUM": [
     "ENER"
@@ -6716,6 +6736,9 @@
   ],
   "USIKKERHED": [
     "TVIVL"
+  ],
+  "USIKKERT": [
+    "NERVØST"
   ],
   "UVEJR": [
     "ORKANER"
@@ -7607,7 +7630,8 @@
     "LÅS"
   ],
   "[IMG]PADLOCKS": [
-    "LÅS"
+    "LÅS",
+    "LÅSE"
   ],
   "[IMG]PAINTBRUSH": [
     "PENSEL"
@@ -7859,6 +7883,9 @@
     "SPIRAL"
   ],
   "[IMG]TABLETENNISPADDLE": [
+    "BAT"
+  ],
+  "[IMG]TABLETENNISRACKET": [
     "BAT"
   ],
   "[IMG]TAPEDISPENSER": [
