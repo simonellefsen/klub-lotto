@@ -2421,3 +2421,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-10 05:17 UTC] ingest | quiz | Hvilken linje markerer overgangen mellem to kalenderdage? | outcome=submitted
 
+## [2026-12-10 05:19 UTC] ingest | ordkløver | Category: `Begreb`; answer pattern `7 / 4` | outcome=submitted
+
