@@ -813,6 +813,9 @@
   "BØJE": [
     "EKSE"
   ],
+  "BØJET": [
+    "EKSET"
+  ],
   "BØLGE": [
     "SØ"
   ],
@@ -1940,7 +1943,8 @@
     "LÆRKE",
     "RYPE",
     "UGLE",
-    "HØNE"
+    "HØNE",
+    "TUKAN"
   ],
   "FUGLE": [
     "ØRNE",
@@ -2808,6 +2812,9 @@
   ],
   "INDHENTER": [
     "NÅR"
+  ],
+  "INDHENTET": [
+    "NÅET"
   ],
   "INDLEDNING": [
     "INTRO"
@@ -3737,6 +3744,9 @@
   "LUTTER": [
     "BAR"
   ],
+  "LX": [
+    "TRES"
+  ],
   "LYD": [
     "DYT"
   ],
@@ -4221,6 +4231,9 @@
   "NEWTON": [
     "N"
   ],
+  "NIDKÆR": [
+    "EMSIG"
+  ],
   "NIST": [
     "PRIK"
   ],
@@ -4272,7 +4285,8 @@
     "INGEN"
   ],
   "NUMMER": [
-    "NR"
+    "NR",
+    "TRICK"
   ],
   "NUTTEDE": [
     "SØDE"
@@ -4951,7 +4965,8 @@
     "LINSESUPPE",
     "SUSHI",
     "RANK",
-    "OMELET"
+    "OMELET",
+    "TOMATSUPPE"
   ],
   "RETNING": [
     "NV",
@@ -6173,6 +6188,9 @@
   "TAST": [
     "KNAP"
   ],
+  "TASTER": [
+    "TANGENTER"
+  ],
   "TAVLEVASKER": [
     "DUKS"
   ],
@@ -6609,6 +6627,9 @@
   ],
   "UDENINDHOLD": [
     "TOM"
+  ],
+  "UDENOMSVØB": [
+    "LIGEUD"
   ],
   "UDFLUGT": [
     "TUR"
@@ -7136,6 +7157,9 @@
   "[IMG]APPLES": [
     "ÆBLER"
   ],
+  "[IMG]ARMCHAIR": [
+    "STOL"
+  ],
   "[IMG]AXE": [
     "ØKSE"
   ],
@@ -7244,6 +7268,9 @@
   ],
   "[IMG]CANDLE": [
     "LYS"
+  ],
+  "[IMG]CAP": [
+    "KASKET"
   ],
   "[IMG]CARROT": [
     "GULEROD"
@@ -7812,6 +7839,9 @@
   ],
   "[IMG]SKELETON": [
     "SKELET"
+  ],
+  "[IMG]SLED": [
+    "SLÆDE"
   ],
   "[IMG]SLINGSHOT": [
     "STYR"
