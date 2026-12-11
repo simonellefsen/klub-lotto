@@ -2437,3 +2437,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-11 05:41 UTC] ingest | quiz | Hvilket københavnsk vartegn blev opført som en forlystelsesp… | outcome=submitted
 
+## [2026-12-11 05:42 UTC] ingest | ordkløver | Category: `Musik og kultur`; answer pattern `2 / 4 / 8`; vis… | outcome=submitted
+
