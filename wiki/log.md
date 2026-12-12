@@ -2451,3 +2451,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-12 06:13 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-12 06:13 UTC] ingest | quiz | Hvilket havdyr er verdens største nulevende fisk? | outcome=submitted
+
