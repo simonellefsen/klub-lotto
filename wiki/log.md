@@ -2455,3 +2455,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-12 06:15 UTC] ingest | ordkløver | Category: `Krop og sundhed`; answer pattern `4 / 7` | outcome=submitted
 
+## [2026-12-12 06:17 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
