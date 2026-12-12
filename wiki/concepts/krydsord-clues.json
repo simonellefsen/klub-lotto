@@ -1490,6 +1490,9 @@
     "ET",
     "SHREK"
   ],
+  "FILMFISK": [
+    "NEMO"
+  ],
   "FILMSELSKAB": [
     "ASA"
   ],
@@ -2378,6 +2381,9 @@
   "HARLOV": [
     "MÅ"
   ],
+  "HARMLØS": [
+    "USKADELIG"
+  ],
   "HARMLØST": [
     "USKADELIGT"
   ],
@@ -2455,6 +2461,9 @@
   ],
   "HENSIGT": [
     "AGT"
+  ],
+  "HERSKE": [
+    "RÅDE"
   ],
   "HIERARKI": [
     "HAKKEORDEN"
@@ -2644,6 +2653,9 @@
   "HVÆSSEDE": [
     "SLEB"
   ],
+  "HVÆSSET": [
+    "SLEBET"
+  ],
   "HYL": [
     "VRÆL"
   ],
@@ -2804,6 +2816,9 @@
   "INDGANG": [
     "DØR"
   ],
+  "INDGANGE": [
+    "DØRE"
+  ],
   "INDHAK": [
     "SLIDS"
   ],
@@ -2926,6 +2941,9 @@
   ],
   "IRRITERET": [
     "ÆRGRET"
+  ],
+  "ISNENDE": [
+    "KOLDT"
   ],
   "ISOLATION": [
     "ENRUM"
@@ -3408,6 +3426,9 @@
   "KURSISTEN": [
     "ELEVEN"
   ],
+  "KURSISTER": [
+    "ELEVER"
+  ],
   "KURSTED": [
     "SPA"
   ],
@@ -3423,6 +3444,9 @@
   ],
   "KYS": [
     "MARENGS"
+  ],
+  "KÆLDER": [
+    "UNDERETAGE"
   ],
   "KÆMPE": [
     "DYSTE",
@@ -4043,6 +4067,9 @@
   "MOREDESIG": [
     "FNES",
     "LO"
+  ],
+  "MORERSIG": [
+    "LER"
   ],
   "MORESIG": [
     "LE"
@@ -5126,7 +5153,8 @@
   ],
   "SANG": [
     "ARIE",
-    "LIED"
+    "LIED",
+    "VISE"
   ],
   "SANGE": [
     "ARIER"
@@ -5941,6 +5969,9 @@
   "STUDERE": [
     "LÆSE"
   ],
+  "STUDERER": [
+    "LÆSER"
+  ],
   "STUEN": [
     "ST"
   ],
@@ -6716,6 +6747,9 @@
   "UNDERLIG": [
     "SÆR"
   ],
+  "UNDERLIGE": [
+    "SÆRE"
+  ],
   "UNDERLIGT": [
     "SÆRT"
   ],
@@ -6786,7 +6820,8 @@
     "UDTOG"
   ],
   "VALUTA": [
-    "EURO"
+    "EURO",
+    "RUPI"
   ],
   "VALUTAKODE": [
     "DKK"
@@ -7487,6 +7522,9 @@
   ],
   "[IMG]GOLDRINGWITHGEMSTONE": [
     "RING"
+  ],
+  "[IMG]GOOSE": [
+    "GÅS"
   ],
   "[IMG]GRAPES": [
     "DRUER"
