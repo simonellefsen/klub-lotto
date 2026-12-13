@@ -287,7 +287,8 @@
     "KAGER",
     "CROISSANT",
     "KAGE",
-    "SNEGLE"
+    "SNEGLE",
+    "TÆRTE"
   ],
   "BAGVÆRKET": [
     "RUGBRØDET"
@@ -552,6 +553,9 @@
   ],
   "BJÆFFE": [
     "GØ"
+  ],
+  "BJÆFFER": [
+    "GØR"
   ],
   "BJÆFFET": [
     "GØET"
@@ -829,7 +833,8 @@
     "YNGELPLEJE"
   ],
   "CAMPINGUDSTYR": [
-    "TELTE"
+    "TELTE",
+    "VILLATELT"
   ],
   "CARDIGAN": [
     "TRØJE"
@@ -1023,7 +1028,8 @@
     "TODDY",
     "KAMILLETE",
     "SOLBÆRSAFT",
-    "CHAMPAGNE"
+    "CHAMPAGNE",
+    "GROG"
   ],
   "DRIKKE": [
     "DIE",
@@ -1546,7 +1552,8 @@
     "NOT"
   ],
   "FISKEN": [
-    "TUNEN"
+    "TUNEN",
+    "ÅLEN"
   ],
   "FJENDE": [
     "ÆRKERIVAL",
@@ -1750,8 +1757,14 @@
   "FORNEMMET": [
     "ANET"
   ],
+  "FORNUFT": [
+    "RÆSON"
+  ],
   "FORRETNING": [
     "BUTIK"
+  ],
+  "FORRYKTE": [
+    "VANVITTIGE"
   ],
   "FORRÅDTE": [
     "SVEG"
@@ -1782,6 +1795,9 @@
   ],
   "FORTRIN": [
     "DYD"
+  ],
+  "FORTROP": [
+    "TETE"
   ],
   "FORTRYDER": [
     "ANGRER"
@@ -2051,7 +2067,8 @@
   ],
   "GAL": [
     "OLM",
-    "ARRIG"
+    "ARRIG",
+    "VRED"
   ],
   "GALOPPEREDE": [
     "RED"
@@ -2337,6 +2354,9 @@
   ],
   "GYST": [
     "ISNET"
+  ],
+  "GÅ": [
+    "TRAVE"
   ],
   "GÅDE": [
     "ENIGMA"
@@ -4929,7 +4949,8 @@
     "ØLOPLUKKER",
     "TESKE",
     "KNIV",
-    "TEN"
+    "TEN",
+    "SEGL"
   ],
   "REDSKABER": [
     "ØKSER",
@@ -6568,6 +6589,9 @@
   "TYGGE": [
     "GUMLE"
   ],
+  "TYPE": [
+    "ART"
+  ],
   "TYRKIET": [
     "TR"
   ],
@@ -7173,6 +7197,9 @@
   ],
   "[IMG]ANCHOR": [
     "ANKER"
+  ],
+  "[IMG]ANGEL": [
+    "ENGEL"
   ],
   "[IMG]ANGELBLOWINGTRUMPET": [
     "ENGEL"
