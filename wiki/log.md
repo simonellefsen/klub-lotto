@@ -2467,3 +2467,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-13 07:16 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-13 07:16 UTC] ingest | quiz | I H.C. Andersens eventyr, hvad hedder kejserens fugl? | outcome=submitted
+
