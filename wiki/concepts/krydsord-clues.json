@@ -335,6 +335,9 @@
   "BARSKT": [
     "RÅT"
   ],
+  "BASSE": [
+    "WIENERBRØD"
+  ],
   "BASSIN": [
     "POOL"
   ],
@@ -845,6 +848,9 @@
   "CENTIMETER": [
     "CM"
   ],
+  "CEREMONI": [
+    "DÅB"
+  ],
   "CHECKTAL": [
     "NITI"
   ],
@@ -874,7 +880,8 @@
     "PC"
   ],
   "COOL": [
-    "SEJE"
+    "SEJE",
+    "SEJ"
   ],
   "COWBOYSTÆVNE": [
     "RODEO"
@@ -1415,7 +1422,8 @@
   ],
   "FARTØJER": [
     "UBÅDE",
-    "FISKERBÅDE"
+    "FISKERBÅDE",
+    "SKIBE"
   ],
   "FARTØJET": [
     "UBÅDEN"
@@ -1886,6 +1894,9 @@
   "FRISKT": [
     "NYT"
   ],
+  "FRIST": [
+    "RESPIT"
+  ],
   "FRISTED": [
     "OASE",
     "ASYL"
@@ -1997,7 +2008,8 @@
     "KELEN"
   ],
   "FURER": [
-    "RILLER"
+    "RILLER",
+    "KELE"
   ],
   "FUT": [
     "PEP"
@@ -3801,6 +3813,9 @@
     "SPOT",
     "LAMPE"
   ],
+  "LYSTHOVED": [
+    "GENI"
+  ],
   "LYTTEUDSTYR": [
     "STETOSKOP"
   ],
@@ -4661,7 +4676,8 @@
     "TID"
   ],
   "PERIODEN": [
-    "UGEN"
+    "UGEN",
+    "WEEKENDEN"
   ],
   "PERIODER": [
     "UGER"
@@ -5094,6 +5110,9 @@
   "RUMORGANISATION": [
     "ESA",
     "NASA"
+  ],
+  "RUNDHÅNDET": [
+    "ØDSEL"
   ],
   "RUSER": [
     "GARN"
@@ -5730,6 +5749,9 @@
   "SPILDTE": [
     "ØDEDE"
   ],
+  "SPILLE": [
+    "LEGE"
+  ],
   "SPILLEBY": [
     "RENO"
   ],
@@ -5923,6 +5945,9 @@
   ],
   "STILLET": [
     "SAT"
+  ],
+  "STILLING": [
+    "JOB"
   ],
   "STIRRE": [
     "GLO"
@@ -6446,7 +6471,8 @@
     "LAER"
   ],
   "TOP": [
-    "ELITE"
+    "ELITE",
+    "ISSE"
   ],
   "TOPPEN": [
     "ELITEN"
@@ -8034,6 +8060,9 @@
   ],
   "[IMG]TWOCHAIRS": [
     "STOLE"
+  ],
+  "[IMG]TWODICESHOWINGONES": [
+    "ENERE"
   ],
   "[IMG]TWOKNITTEDHATS": [
     "HUER"
