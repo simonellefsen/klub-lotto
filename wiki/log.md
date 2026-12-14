@@ -2485,3 +2485,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-14 05:10 UTC] ingest | quiz | Hvilket vandfald er verdens højeste uafbrudte fald? | outcome=submitted
 
+## [2026-12-14 05:11 UTC] ingest | ordkløver | Category: `Makkerpar`; answer pattern `6 / 2 / 9`; visual la… | outcome=submitted
+
