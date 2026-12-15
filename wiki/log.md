@@ -2501,3 +2501,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-15 05:36 UTC] ingest | quiz | Hvilken dansk sangerinde står bag hittet 'Only Teardrops', d… | outcome=submitted
 
+## [2026-12-15 05:38 UTC] ingest | ordkløver | Category: `Film og tv`; answer pattern `5 / 6` | outcome=submitted
+
