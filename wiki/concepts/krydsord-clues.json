@@ -117,6 +117,9 @@
   "ADELSMÆND": [
     "GREVER"
   ],
+  "ADRESSE": [
+    "BOPÆL"
+  ],
   "AFBRYDER": [
     "RELÆ"
   ],
@@ -451,6 +454,9 @@
     "NUSSET",
     "UREN"
   ],
+  "BESKYLDNING": [
+    "ANKLAGE"
+  ],
   "BESKYTTES": [
     "FREDES"
   ],
@@ -484,6 +490,9 @@
   ],
   "BEVIS": [
     "ATTEST"
+  ],
+  "BEVÆGEDE": [
+    "RØRTE"
   ],
   "BEVÆGELIGE": [
     "AGILE"
@@ -800,7 +809,8 @@
     "KANOER"
   ],
   "BÅDUDSTYR": [
-    "ÅREGAFLER"
+    "ÅREGAFLER",
+    "ÅRER"
   ],
   "BÆGER": [
     "KOP"
@@ -1209,6 +1219,9 @@
   "EKSAMEN": [
     "HF"
   ],
+  "EKSTREM": [
+    "YDERLIGHED"
+  ],
   "ELENDIGHED": [
     "YNK"
   ],
@@ -1238,6 +1251,9 @@
   ],
   "ENERGI": [
     "EL"
+  ],
+  "ENERGIKILDE": [
+    "SOL"
   ],
   "ENFOLDIG": [
     "GODTROENDE"
@@ -4107,7 +4123,8 @@
     "LER"
   ],
   "MORESIG": [
-    "LE"
+    "LE",
+    "GRINE"
   ],
   "MORETSIG": [
     "LEET"
@@ -5314,6 +5331,9 @@
     "REJE",
     "ØSTERS"
   ],
+  "SKAMLØS": [
+    "UBLU"
+  ],
   "SKIB": [
     "MF",
     "MS",
@@ -5649,6 +5669,9 @@
   "SNEGL": [
     "KONK"
   ],
+  "SNEHYTTE": [
+    "IGLO"
+  ],
   "SNILDE": [
     "LIST"
   ],
@@ -5952,6 +5975,9 @@
   "STIRRE": [
     "GLO"
   ],
+  "STIRRER": [
+    "GLOR"
+  ],
   "STIVNAKKEDE": [
     "RIGIDE"
   ],
@@ -6061,6 +6087,9 @@
     "NM",
     "VM",
     "SM"
+  ],
+  "STØDE": [
+    "PUFFE"
   ],
   "STØJE": [
     "LARME"
@@ -6779,6 +6808,9 @@
     "MAT",
     "GRUMSET"
   ],
+  "UKOMPLICEREDE": [
+    "ENKLE"
+  ],
   "ULEMPE": [
     "GENE"
   ],
@@ -6847,6 +6879,9 @@
   ],
   "UVEJR": [
     "ORKANER"
+  ],
+  "UVORN": [
+    "FRÆK"
   ],
   "V": [
     "FEM"
@@ -7132,6 +7167,9 @@
   "VÅGEN": [
     "KVIK"
   ],
+  "VÆDDELØB": [
+    "RÆS"
+  ],
   "VÆDE": [
     "REGN"
   ],
@@ -7166,7 +7204,8 @@
     "STÅET"
   ],
   "VÆRK": [
-    "EPOS"
+    "EPOS",
+    "OPERA"
   ],
   "VÆRKE": [
     "MURRE"
@@ -7775,6 +7814,9 @@
   "[IMG]PASTRY": [
     "SNEGL"
   ],
+  "[IMG]PEACOCK": [
+    "PÅFUGL"
+  ],
   "[IMG]PEAR": [
     "PÆRE"
   ],
@@ -8013,7 +8055,8 @@
     "TAPE"
   ],
   "[IMG]TEABAG": [
-    "TEBREV"
+    "TEBREV",
+    "TE"
   ],
   "[IMG]TEDDYBEAR": [
     "BAMSE"
