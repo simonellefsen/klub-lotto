@@ -2513,3 +2513,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-16 05:37 UTC] ingest | kædeord | Chain words: trace words through a letter grid (50 points fo… | outcome=submitted
 
+## [2026-12-16 05:37 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
+
