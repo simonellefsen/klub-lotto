@@ -2515,3 +2515,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-16 05:37 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-16 05:37 UTC] ingest | quiz | I hvilket land opstod nigiri-sushi? | outcome=submitted
+
