@@ -254,6 +254,9 @@
   "ARBEJDER": [
     "VIRKER"
   ],
+  "ARBEJDSOMME": [
+    "ENERGISKE"
+  ],
   "ARKBYGGER": [
     "NOA"
   ],
@@ -1723,6 +1726,9 @@
   "FORKASTE": [
     "VRAGE"
   ],
+  "FORKASTES": [
+    "VRAGES"
+  ],
   "FORKERT": [
     "USAND",
     "GALT"
@@ -1941,6 +1947,9 @@
     "OLIVEN",
     "VANDMELON"
   ],
+  "FRUGTDYRKER": [
+    "ÆBLEAVLER"
+  ],
   "FRUGTER": [
     "ABRIKOSER",
     "NEKTARINER",
@@ -2088,7 +2097,8 @@
     "ORKEDE"
   ],
   "GADE": [
-    "ALLE"
+    "ALLE",
+    "VEJ"
   ],
   "GADEKUNST": [
     "GAVLMALERI"
@@ -2490,6 +2500,9 @@
   ],
   "HEJSEVÆRK": [
     "KRAN"
+  ],
+  "HEJSEVÆRKET": [
+    "GIEN"
   ],
   "HEL": [
     "AL"
@@ -3908,6 +3921,9 @@
   "MAGASIN": [
     "BLAD"
   ],
+  "MAKEUP": [
+    "SMINKE"
+  ],
   "MAKKEDERET": [
     "ADLØD"
   ],
@@ -4990,7 +5006,8 @@
     "SKEER",
     "LEER",
     "NÅLE",
-    "SYLE"
+    "SYLE",
+    "KOSTE"
   ],
   "REDSKABET": [
     "ÅBNEREN",
@@ -5369,6 +5386,9 @@
   "SKILTETEKST": [
     "P",
     "STÅ"
+  ],
+  "SKIMMEL": [
+    "MUG"
   ],
   "SKIMTE": [
     "ANE"
@@ -7220,7 +7240,8 @@
     "FE",
     "NISSE",
     "MARE",
-    "ENGEL"
+    "ENGEL",
+    "ORK"
   ],
   "VÆSKE": [
     "ÆTER",
@@ -7304,6 +7325,9 @@
   ],
   "[IMG]BATHROOMSCALE": [
     "ÆGGEUR"
+  ],
+  "[IMG]BATTERY": [
+    "BATTERI"
   ],
   "[IMG]BEANIE": [
     "HUE"
@@ -8160,6 +8184,9 @@
   ],
   "[IMG]WINEGLASS": [
     "VIN"
+  ],
+  "[IMG]WISHBONE": [
+    "LE"
   ],
   "[IMG]WOODENBARREL": [
     "TØNDE"
