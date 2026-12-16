@@ -2519,3 +2519,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-16 05:40 UTC] ingest | ordkløver | Category: `Udtryk`; answer pattern `2 / 3 / 3 / 2 / 5 / 4`; … | outcome=submitted
 
+## [2026-12-16 05:41 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
