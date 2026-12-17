@@ -1207,6 +1207,9 @@
   "EFTERSKRIFT": [
     "PS"
   ],
+  "EGENHÆNDIGT": [
+    "SELV"
+  ],
   "EJEDE": [
     "BESAD"
   ],
@@ -1513,6 +1516,9 @@
     "TIKANT",
     "NIKANT"
   ],
+  "FIKS": [
+    "ELEGANT"
+  ],
   "FIKSE": [
     "ORDNE"
   ],
@@ -1756,6 +1762,9 @@
   ],
   "FORLYSTELSE": [
     "RUTSJEBANE"
+  ],
+  "FORME": [
+    "DANNE"
   ],
   "FORMER": [
     "DANNER"
@@ -2386,6 +2395,9 @@
   ],
   "GUITAR": [
     "GUITAR"
+  ],
+  "GYS": [
+    "ILING"
   ],
   "GYSE": [
     "ISNE"
@@ -3905,6 +3917,9 @@
   ],
   "LØFTE": [
     "ED"
+  ],
+  "LØNNEN": [
+    "GAGEN"
   ],
   "LØNNINGER": [
     "GAGER"
@@ -5762,7 +5777,8 @@
     "ØJENLÆGER"
   ],
   "SPECIEL": [
-    "SÆRLIG"
+    "SÆRLIG",
+    "UNIK"
   ],
   "SPEKULERE": [
     "RUGE"
@@ -5781,7 +5797,8 @@
     "SKAK",
     "UNO",
     "DAM",
-    "LUDO"
+    "LUDO",
+    "LOTTO"
   ],
   "SPILDER": [
     "ØDER"
@@ -6224,6 +6241,9 @@
   "SÆTTERPRISPÅ": [
     "NYDER"
   ],
+  "SØD": [
+    "ARTIG"
+  ],
   "SØDEMIDDEL": [
     "ROESUKKER",
     "DRUESUKKER",
@@ -6339,6 +6359,9 @@
   ],
   "TELEVISION": [
     "TV"
+  ],
+  "TELT": [
+    "TIPI"
   ],
   "TEMA": [
     "EMNE"
@@ -7248,7 +7271,8 @@
     "VAND"
   ],
   "VÆSNER": [
-    "ENGLE"
+    "ENGLE",
+    "TROLDE"
   ],
   "VÆSNET": [
     "ENGLEN",
@@ -7525,6 +7549,9 @@
   "[IMG]CUPOFTEA": [
     "TEKOP",
     "TE"
+  ],
+  "[IMG]CUPOFTEAWITHTEABAG": [
+    "TEKOP"
   ],
   "[IMG]DANISHFLAG": [
     "FLAG"
@@ -8128,6 +8155,9 @@
   "[IMG]TWOCHAIRS": [
     "STOLE"
   ],
+  "[IMG]TWODICESHOWINGONEPIPEACH": [
+    "ENERE"
+  ],
   "[IMG]TWODICESHOWINGONES": [
     "ENERE"
   ],
@@ -8148,6 +8178,9 @@
   ],
   "[IMG]TWOSEAGULLS": [
     "MÅGER"
+  ],
+  "[IMG]TWOTREEBRANCHES": [
+    "GRENE"
   ],
   "[IMG]TWOWRISTWATCHES": [
     "URE"
