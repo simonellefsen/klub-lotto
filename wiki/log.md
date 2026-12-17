@@ -2533,3 +2533,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-17 05:18 UTC] ingest | quiz | Hvilket parti blev stiftet i 1871 som Danmarks første social… | outcome=submitted
 
+## [2026-12-17 05:19 UTC] ingest | ordkløver | Category: `Formalia`; answer pattern `9` | outcome=submitted
+
