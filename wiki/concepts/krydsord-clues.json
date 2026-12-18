@@ -1180,6 +1180,9 @@
     "LÆ",
     "LY"
   ],
+  "DÆKSLET": [
+    "LÅGET"
+  ],
   "DØJER": [
     "LIDER"
   ],
@@ -1286,6 +1289,9 @@
   ],
   "ENKELTE": [
     "FÅ"
+  ],
+  "ENORM": [
+    "STOR"
   ],
   "ENS": [
     "IDENTISKE"
@@ -2269,6 +2275,9 @@
   "GODTBRUGTE": [
     "NEDSLIDTE"
   ],
+  "GODTROENDE": [
+    "NAIVE"
+  ],
   "GODTSLAG": [
     "ES"
   ],
@@ -3143,6 +3152,9 @@
   ],
   "KARAT": [
     "K"
+  ],
+  "KASSE": [
+    "ÆSKE"
   ],
   "KASTESKYTS": [
     "SNEBOLD"
@@ -4488,6 +4500,9 @@
   "OMTALTE": [
     "NÆVNTE"
   ],
+  "OPERA": [
+    "AIDA"
+  ],
   "OPFINDER": [
     "EDISON"
   ],
@@ -5507,6 +5522,9 @@
   "SKYNDTSIG": [
     "ILET"
   ],
+  "SKÆGGE": [
+    "SJOVE"
+  ],
   "SKÆLDEUD": [
     "RASE"
   ],
@@ -5810,7 +5828,8 @@
     "ØDEDE"
   ],
   "SPILLE": [
-    "LEGE"
+    "LEGE",
+    "RAFLE"
   ],
   "SPILLEBY": [
     "RENO"
@@ -6207,6 +6226,9 @@
     "BESE",
     "BESIGTIGE"
   ],
+  "SYNEDE": [
+    "BESÅ"
+  ],
   "SYNER": [
     "BESER"
   ],
@@ -6418,7 +6440,8 @@
     "ASIER",
     "SOJA",
     "CHILISAUCE",
-    "ASIE"
+    "ASIE",
+    "SOVS"
   ],
   "TILBEREDE": [
     "PANERE"
@@ -6657,7 +6680,8 @@
     "ØVEDE"
   ],
   "TRÆNER": [
-    "INSTRUKTØR"
+    "INSTRUKTØR",
+    "ØVER"
   ],
   "TRÆSORT": [
     "TEAK"
