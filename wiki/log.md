@@ -2547,3 +2547,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-18 05:26 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-18 05:26 UTC] ingest | quiz | Hvilket dansk slot forbindes med slottet i Shakespeares Haml… | outcome=submitted
+
