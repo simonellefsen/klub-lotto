@@ -2549,3 +2549,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-18 05:26 UTC] ingest | quiz | Hvilket dansk slot forbindes med slottet i Shakespeares Haml… | outcome=submitted
 
+## [2026-12-18 05:27 UTC] ingest | ordkløver | Category: `Begreb`; answer pattern `11 / 5` | outcome=submitted
+
