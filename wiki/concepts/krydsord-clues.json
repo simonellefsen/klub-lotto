@@ -476,6 +476,9 @@
     "BØVL",
     "MAS"
   ],
+  "BESØGENDE": [
+    "GÆST"
+  ],
   "BETEGNELSER": [
     "NAVNE"
   ],
@@ -704,7 +707,8 @@
   ],
   "BRANCHE": [
     "IT",
-    "FAG"
+    "FAG",
+    "VVS"
   ],
   "BRAS": [
     "MØG",
@@ -1154,7 +1158,8 @@
     "LØVER",
     "INSEKT",
     "ORNE",
-    "KVIE"
+    "KVIE",
+    "TIGER"
   ],
   "DYRELIV": [
     "FAUNA"
@@ -2113,7 +2118,8 @@
   ],
   "GADE": [
     "ALLE",
-    "VEJ"
+    "VEJ",
+    "STRØG"
   ],
   "GADEKUNST": [
     "GAVLMALERI"
@@ -2405,6 +2411,9 @@
   "GUITAR": [
     "GUITAR"
   ],
+  "GUT": [
+    "DRENG"
+  ],
   "GYS": [
     "ILING"
   ],
@@ -2605,6 +2614,9 @@
   "HJULPET": [
     "LETTET"
   ],
+  "HJÆLP": [
+    "ASSISTANCE"
+  ],
   "HJÆLPEMIDDEL": [
     "LUP"
   ],
@@ -2635,6 +2647,9 @@
   ],
   "HOLDETÆT": [
     "TIE"
+  ],
+  "HOLDNING": [
+    "ANSKUELSE"
   ],
   "HOLDTMUND": [
     "TAV"
@@ -2705,6 +2720,9 @@
   "HURRARÅB": [
     "LEVE"
   ],
+  "HURTIGSTMULIGT": [
+    "SNAREST"
+  ],
   "HURTIGT": [
     "TJEPT"
   ],
@@ -2758,6 +2776,9 @@
   "HYRET": [
     "ANSAT",
     "ENGAGERET"
+  ],
+  "HÅB": [
+    "ØNSKE"
   ],
   "HÅNDARBEJDE": [
     "SYTØJ",
@@ -3341,6 +3362,9 @@
   ],
   "KONTRA": [
     "IMOD"
+  ],
+  "KONTROL": [
+    "TJEK"
   ],
   "KOPIERE": [
     "KLONE"
@@ -4906,6 +4930,9 @@
   "PSYKEDEL": [
     "EGO"
   ],
+  "PUBLICEREDE": [
+    "UDGAV"
+  ],
   "PUBLIKATION": [
     "UGESKRIFT"
   ],
@@ -4923,6 +4950,9 @@
   ],
   "PURERET": [
     "MOSET"
+  ],
+  "PY": [
+    "NATTØJ"
   ],
   "PYNT": [
     "NÆS",
@@ -5530,6 +5560,9 @@
   ],
   "SKÆR": [
     "REN"
+  ],
+  "SKÆRE": [
+    "SNITTE"
   ],
   "SKØN": [
     "HERLIG"
@@ -7679,6 +7712,9 @@
   ],
   "[IMG]GLASSES": [
     "BRILLER"
+  ],
+  "[IMG]GLASSOFREDWINE": [
+    "VIN"
   ],
   "[IMG]GLOBE": [
     "GLOBUS"
