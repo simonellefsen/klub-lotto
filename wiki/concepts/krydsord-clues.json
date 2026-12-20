@@ -294,7 +294,8 @@
     "CROISSANT",
     "KAGE",
     "SNEGLE",
-    "TÆRTE"
+    "TÆRTE",
+    "BRUNKAGER"
   ],
   "BAGVÆRKET": [
     "RUGBRØDET"
@@ -649,6 +650,9 @@
   "BOBLER": [
     "BRUSER",
     "BRUS"
+  ],
+  "BOER": [
+    "REDER"
   ],
   "BOET": [
     "REDEN"
@@ -1159,7 +1163,8 @@
     "INSEKT",
     "ORNE",
     "KVIE",
-    "TIGER"
+    "TIGER",
+    "ÆSLER"
   ],
   "DYRELIV": [
     "FAUNA"
@@ -1171,6 +1176,9 @@
     "RÅEN",
     "RÆVEN",
     "ÆSLET"
+  ],
+  "DYRKE": [
+    "AVLE"
   ],
   "DYRKER": [
     "AVLER"
@@ -1451,7 +1459,8 @@
     "UBÅD",
     "ARK",
     "SKIB",
-    "PRAM"
+    "PRAM",
+    "BÅD"
   ],
   "FARTØJER": [
     "UBÅDE",
@@ -2207,6 +2216,9 @@
   ],
   "GIGABYTE": [
     "GB"
+  ],
+  "GIKNED": [
+    "SANK"
   ],
   "GIKOP": [
     "STEG"
@@ -3930,7 +3942,8 @@
   "LØB": [
     "RENDTE",
     "RISLEDE",
-    "ILEDE"
+    "ILEDE",
+    "RALLY"
   ],
   "LØBE": [
     "SPÆNE",
@@ -5072,7 +5085,8 @@
   "REDSKABET": [
     "ÅBNEREN",
     "TRAGTEN",
-    "LEEN"
+    "LEEN",
+    "SIEN"
   ],
   "REGNERMED": [
     "FORVENTER"
@@ -5436,6 +5450,9 @@
   ],
   "SKIDTSAMLER": [
     "FEJEBAKKE"
+  ],
+  "SKIK": [
+    "VANE"
   ],
   "SKILLE": [
     "DELE"
@@ -5849,7 +5866,8 @@
     "UNO",
     "DAM",
     "LUDO",
-    "LOTTO"
+    "LOTTO",
+    "BOB"
   ],
   "SPILDER": [
     "ØDER"
@@ -7570,6 +7588,9 @@
   "[IMG]COFFEECUP": [
     "KOP"
   ],
+  "[IMG]COILEDROPE": [
+    "REB"
+  ],
   "[IMG]COLANDER": [
     "SI"
   ],
@@ -8224,6 +8245,9 @@
   "[IMG]TWOKNITTEDHATS": [
     "HUER"
   ],
+  "[IMG]TWOMONKEYS": [
+    "ABER"
+  ],
   "[IMG]TWOPEARS": [
     "PÆRER"
   ],
@@ -8335,7 +8359,8 @@
     "KNUST"
   ],
   "ØDELÆGGE": [
-    "KNUSE"
+    "KNUSE",
+    "SMADRE"
   ],
   "ØGLE": [
     "LEGUAN",
