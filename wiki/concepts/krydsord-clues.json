@@ -973,6 +973,9 @@
     "IS",
     "TRIFLI"
   ],
+  "DIESHOWINGONEPIP": [
+    "ENER"
+  ],
   "DIGT": [
     "ODE",
     "RIM",
@@ -1317,6 +1320,9 @@
   ],
   "ENTERTAINER": [
     "NAR"
+  ],
+  "ENTUSIASME": [
+    "IVER"
   ],
   "ENVELOPE": [
     "BREV"
@@ -1940,7 +1946,8 @@
     "VELOPLAGT"
   ],
   "FRISKE": [
-    "KÆKKE"
+    "KÆKKE",
+    "NYE"
   ],
   "FRISKT": [
     "NYT"
@@ -3333,6 +3340,9 @@
   "KNIBE": [
     "NIVE"
   ],
+  "KNIRKE": [
+    "KNAGE"
+  ],
   "KNIRKEDE": [
     "PEB"
   ],
@@ -3395,7 +3405,8 @@
     "LOER"
   ],
   "KORNSORT": [
-    "RUG"
+    "RUG",
+    "HAVRE"
   ],
   "KORPS": [
     "GARDE"
@@ -3600,6 +3611,9 @@
   ],
   "KÆRTEGNER": [
     "AER"
+  ],
+  "KÆRTEGNET": [
+    "AET"
   ],
   "KØD": [
     "SUL"
@@ -4496,6 +4510,9 @@
   "OASER": [
     "ÅNDEHULLER"
   ],
+  "OCEAN": [
+    "HAV"
+  ],
   "OFTE": [
     "TIT"
   ],
@@ -4602,7 +4619,8 @@
     "SVADA"
   ],
   "ORGAN": [
-    "NYRE"
+    "NYRE",
+    "LEVER"
   ],
   "ORGANISATION": [
     "NASA",
@@ -4809,7 +4827,8 @@
     "TORV"
   ],
   "PLAGE": [
-    "GENERE"
+    "GENERE",
+    "CHIKANERE"
   ],
   "PLANET": [
     "URANUS",
@@ -5763,6 +5782,9 @@
   "SNAVS": [
     "SOD"
   ],
+  "SNAVSEDE": [
+    "URENE"
+  ],
   "SNAVSET": [
     "UREN"
   ],
@@ -6226,7 +6248,8 @@
     "VEG"
   ],
   "SVAMP": [
-    "ØSTERSHAT"
+    "ØSTERSHAT",
+    "CHAMPIGNON"
   ],
   "SVAR": [
     "JA",
@@ -7085,7 +7108,8 @@
     "OM"
   ],
   "VEDVARENDE": [
-    "EVIG"
+    "EVIG",
+    "EVIGE"
   ],
   "VEG": [
     "SLAP"
@@ -7673,6 +7697,9 @@
   ],
   "[IMG]EARTHWORM": [
     "ORM"
+  ],
+  "[IMG]EGG": [
+    "ÆG"
   ],
   "[IMG]EGGTIMER": [
     "ÆGGEUR"
