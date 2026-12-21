@@ -2595,3 +2595,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-21 06:46 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-21 06:47 UTC] ingest | quiz | Hvilken klassisk roman af Mary Shelley handler om en vidensk… | outcome=submitted
+
