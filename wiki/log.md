@@ -2613,3 +2613,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-22 06:32 UTC] ingest | quiz | Hvem besteg i 1978 Mount Everest sammen med Peter Habeler ud… | outcome=submitted
 
+## [2026-12-22 06:33 UTC] ingest | ordkløver | Category: `Sted`; answer pattern `5 / 8` | outcome=submitted
+
