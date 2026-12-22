@@ -2611,3 +2611,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-22 06:32 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-22 06:32 UTC] ingest | quiz | Hvem besteg i 1978 Mount Everest sammen med Peter Habeler ud… | outcome=submitted
+
