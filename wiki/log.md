@@ -2621,3 +2621,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-22 06:58 UTC] ingest | blok for blok | Reach 200 points (1010!-style block puzzle) | outcome=submitted
 
+## [2026-12-23 07:08 UTC] ingest | kuglejagten | Reach 4200 points in 40 taps (same-colour ball groups) | outcome=submitted
+
