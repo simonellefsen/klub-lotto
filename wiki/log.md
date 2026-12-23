@@ -2629,3 +2629,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-23 07:09 UTC] ingest | quiz | Hvilken sø er verdens største efter areal? | outcome=submitted
 
+## [2026-12-23 07:13 UTC] ingest | ordkløver | Category: `Udtryk`; answer pattern `8` | outcome=submitted
+
