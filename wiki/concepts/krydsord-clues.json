@@ -1548,6 +1548,9 @@
   "FIKSE": [
     "ORDNE"
   ],
+  "FIKSES": [
+    "LAVES"
+  ],
   "FILEN": [
     "RASPEN"
   ],
@@ -2275,6 +2278,9 @@
   ],
   "GNAVEDE": [
     "BED"
+  ],
+  "GNAVEN": [
+    "EDDIKESUR"
   ],
   "GNAVER": [
     "JORDEGERN"
@@ -3526,6 +3532,9 @@
   "KRÆNKELSE": [
     "TORT"
   ],
+  "KULØR": [
+    "SPAR"
+  ],
   "KUN": [
     "BARE"
   ],
@@ -4231,6 +4240,9 @@
   ],
   "MOTORSKIB": [
     "MS"
+  ],
+  "MOTORVEJ": [
+    "E"
   ],
   "MULD": [
     "JORD"
@@ -6290,6 +6302,9 @@
   "SYDVEST": [
     "SV"
   ],
+  "SYEDE": [
+    "RIEDE"
+  ],
   "SYGDOM": [
     "SOT"
   ],
@@ -6515,7 +6530,8 @@
     "SOJA",
     "CHILISAUCE",
     "ASIE",
-    "SOVS"
+    "SOVS",
+    "DIP"
   ],
   "TILBEREDE": [
     "PANERE"
@@ -6769,6 +6785,9 @@
   ],
   "TURDE": [
     "VOVE"
+  ],
+  "TURNIPS": [
+    "ROER"
   ],
   "TVEKAMP": [
     "DUEL"
