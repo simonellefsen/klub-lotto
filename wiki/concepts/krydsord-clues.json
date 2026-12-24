@@ -180,7 +180,8 @@
     "NIE"
   ],
   "ALENE": [
-    "SOLO"
+    "SOLO",
+    "ENSOM"
   ],
   "ALMINDELIGE": [
     "GÆNGSE"
@@ -954,6 +955,9 @@
   "DECIBEL": [
     "DB"
   ],
+  "DECIGRAM": [
+    "DG"
+  ],
   "DECILITER": [
     "DL"
   ],
@@ -962,6 +966,9 @@
   ],
   "DEKANTERE": [
     "ILTE"
+  ],
+  "DEPOT": [
+    "LAGER"
   ],
   "DER": [
     "SOM"
@@ -1616,6 +1623,9 @@
   "FISKEN": [
     "TUNEN",
     "ÅLEN"
+  ],
+  "FISKEUDSTYR": [
+    "KROG"
   ],
   "FJENDE": [
     "ÆRKERIVAL",
@@ -2667,6 +2677,9 @@
   "HOLDEMEGETAF": [
     "ELSKE"
   ],
+  "HOLDER": [
+    "VARER"
+  ],
   "HOLDERMEGETAF": [
     "ELSKER"
   ],
@@ -3382,6 +3395,9 @@
   "KOMPETENT": [
     "DREVENT"
   ],
+  "KOMPONIST": [
+    "VERDI"
+  ],
   "KONGEDØMME": [
     "UK"
   ],
@@ -3705,6 +3721,9 @@
   "LANDLIGT": [
     "RURALT"
   ],
+  "LANGEDE": [
+    "RAKTE"
+  ],
   "LANGS": [
     "AD"
   ],
@@ -3905,6 +3924,9 @@
   "LUKKET": [
     "NEDLAGT",
     "NEDRULLET"
+  ],
+  "LUKSUS": [
+    "SVIR"
   ],
   "LUNS": [
     "BID"
@@ -5169,7 +5191,8 @@
     "SUSHI",
     "RANK",
     "OMELET",
-    "TOMATSUPPE"
+    "TOMATSUPPE",
+    "FLÆSKESTEG"
   ],
   "RETNING": [
     "NV",
@@ -5662,6 +5685,9 @@
     "ARGT",
     "GRELT"
   ],
+  "SLENDRIAN": [
+    "LAL"
+  ],
   "SLET": [
     "ILDE"
   ],
@@ -6126,7 +6152,8 @@
     "RIGID"
   ],
   "STJERNE": [
-    "DIVA"
+    "DIVA",
+    "VEGA"
   ],
   "STOF": [
     "KAKI",
@@ -6307,6 +6334,9 @@
   ],
   "SYGDOM": [
     "SOT"
+  ],
+  "SYMBOL": [
+    "KORS"
   ],
   "SYN": [
     "SKUE"
@@ -6531,7 +6561,8 @@
     "CHILISAUCE",
     "ASIE",
     "SOVS",
-    "DIP"
+    "DIP",
+    "FLØDESOVS"
   ],
   "TILBEREDE": [
     "PANERE"
@@ -6600,7 +6631,8 @@
     "FR"
   ],
   "TJAVS": [
-    "LOK"
+    "LOK",
+    "TOT"
   ],
   "TO": [
     "II"
@@ -7150,6 +7182,9 @@
   "VEJLEDER": [
     "GURU"
   ],
+  "VEJRFORHOLD": [
+    "KLIMA"
+  ],
   "VEJRMELDER": [
     "DMI"
   ],
@@ -7562,6 +7597,9 @@
   "[IMG]CANDLE": [
     "LYS"
   ],
+  "[IMG]CANDYCANE": [
+    "STOK"
+  ],
   "[IMG]CAP": [
     "KASKET"
   ],
@@ -7603,6 +7641,9 @@
   ],
   "[IMG]CHICKEN": [
     "HØNE"
+  ],
+  "[IMG]CHRISTMASTREE": [
+    "GRANTRÆ"
   ],
   "[IMG]CINNAMONROLL": [
     "REB"
