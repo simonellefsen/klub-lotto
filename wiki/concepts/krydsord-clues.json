@@ -463,7 +463,8 @@
     "ANKLAGE"
   ],
   "BESKYTTES": [
-    "FREDES"
+    "FREDES",
+    "VÆRNES"
   ],
   "BESKÆFTIGELSE": [
     "YRKE"
@@ -1820,7 +1821,8 @@
     "KIM",
     "TOM",
     "ÅSE",
-    "PUK"
+    "PUK",
+    "EA"
   ],
   "FORNEM": [
     "ADELIG"
@@ -3398,6 +3400,9 @@
   "KOMPONIST": [
     "VERDI"
   ],
+  "KONGE": [
+    "DROT"
+  ],
   "KONGEDØMME": [
     "UK"
   ],
@@ -4591,6 +4596,9 @@
   "OPERA": [
     "AIDA"
   ],
+  "OPFATTET": [
+    "ÆNSET"
+  ],
   "OPFINDER": [
     "EDISON"
   ],
@@ -4642,6 +4650,9 @@
   "OPTEGNELSER": [
     "NOTER",
     "NOTATER"
+  ],
+  "OPTRÆKKERI": [
+    "ÅGER"
   ],
   "ORD": [
     "GLOSE"
@@ -4829,7 +4840,8 @@
   ],
   "PERIODEN": [
     "UGEN",
-    "WEEKENDEN"
+    "WEEKENDEN",
+    "DAGEN"
   ],
   "PERIODER": [
     "UGER"
@@ -5171,6 +5183,9 @@
   ],
   "RENSEMIDDEL": [
     "SÆBE"
+  ],
+  "REPETITION": [
+    "GENTAGELSE"
   ],
   "RESERVERE": [
     "BOOKE"
@@ -5564,6 +5579,9 @@
   ],
   "SKOLEUDSTYR": [
     "TAVLE"
+  ],
+  "SKOVE": [
+    "LUNDE"
   ],
   "SKOVEN": [
     "LUNDEN"
@@ -7717,6 +7735,9 @@
   ],
   "[IMG]DANISHFLAG": [
     "FLAG"
+  ],
+  "[IMG]DANISHPASTRY": [
+    "SNEGL"
   ],
   "[IMG]DESKLAMP": [
     "LAMPE"
