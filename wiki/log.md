@@ -2661,3 +2661,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-25 07:18 UTC] ingest | quiz | Hvilken Pixar-film handler om en rotte, der drømmer om at bl… | outcome=submitted
 
+## [2026-12-25 07:18 UTC] ingest | ordkløver | Category: `På verdenskortet`; answer pattern `3 / 9 / 3` | outcome=submitted
+
