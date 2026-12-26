@@ -2175,7 +2175,8 @@
     "ENTRE"
   ],
   "GANGE": [
-    "ENTREER"
+    "ENTREER",
+    "STIER"
   ],
   "GANGEN": [
     "ENTREEN"
@@ -2605,7 +2606,8 @@
     "HONNØR",
     "DAVS",
     "VELKOMMEN",
-    "SALUT"
+    "SALUT",
+    "NIK"
   ],
   "HILSER": [
     "NEJER"
@@ -4791,7 +4793,8 @@
   ],
   "PASSE": [
     "ANSTÅ",
-    "STÅ"
+    "STÅ",
+    "PLEJE"
   ],
   "PASSERPÅ": [
     "VOGTER"
@@ -5145,7 +5148,8 @@
     "LEER",
     "NÅLE",
     "SYLE",
-    "KOSTE"
+    "KOSTE",
+    "SAKSE"
   ],
   "REDSKABET": [
     "ÅBNEREN",
@@ -6113,7 +6117,8 @@
   ],
   "STEMME": [
     "ALT",
-    "BAS"
+    "BAS",
+    "VOTERE"
   ],
   "STEN": [
     "RAL"
@@ -6442,6 +6447,9 @@
   "TALENT": [
     "EVNE"
   ],
+  "TALENTER": [
+    "EVNER"
+  ],
   "TALENTET": [
     "EVNEN"
   ],
@@ -6599,6 +6607,9 @@
   ],
   "TILLØB": [
     "RUN"
+  ],
+  "TILPASSE": [
+    "TIME"
   ],
   "TILPASSEDE": [
     "JUSTEREDE"
@@ -7060,7 +7071,8 @@
   "UNGE": [
     "LAM",
     "KID",
-    "FØL"
+    "FØL",
+    "HUNDEHVALP"
   ],
   "UNGER": [
     "KALVE",
@@ -7196,6 +7208,9 @@
   ],
   "VEJFÆLLE": [
     "NABO"
+  ],
+  "VEJLEDE": [
+    "RÅDE"
   ],
   "VEJLEDER": [
     "GURU"
@@ -8276,6 +8291,9 @@
   "[IMG]STITCHES": [
     "AR"
   ],
+  "[IMG]SUBMARINE": [
+    "UBÅD"
+  ],
   "[IMG]SUN": [
     "SOL"
   ],
@@ -8318,6 +8336,9 @@
   ],
   "[IMG]TREE": [
     "TRÆ"
+  ],
+  "[IMG]TREEBRANCH": [
+    "GREN"
   ],
   "[IMG]TREESTUMPWITHROOTS": [
     "ROD"
@@ -8385,6 +8406,9 @@
   ],
   "[IMG]VEST": [
     "VEST"
+  ],
+  "[IMG]VIOLIN": [
+    "VIOLIN"
   ],
   "[IMG]WARDROBE": [
     "SKAB"
