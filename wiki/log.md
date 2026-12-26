@@ -2675,3 +2675,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-26 07:55 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-26 07:55 UTC] ingest | quiz | Hvilket år blev Eurovision Song Contest aflyst for første ga… | outcome=submitted
+
