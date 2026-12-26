@@ -2679,3 +2679,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-26 07:56 UTC] ingest | ordkløver | Category: `Musik`; answer pattern `6 / 6` | outcome=submitted
 
+## [2026-12-26 07:57 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
