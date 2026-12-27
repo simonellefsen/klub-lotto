@@ -1175,7 +1175,8 @@
     "ORNE",
     "KVIE",
     "TIGER",
-    "ÆSLER"
+    "ÆSLER",
+    "ELGTYR"
   ],
   "DYRELIV": [
     "FAUNA"
@@ -2714,6 +2715,9 @@
   "HORNLYD": [
     "DYT"
   ],
+  "HORRIBELT": [
+    "UHØRT"
+  ],
   "HOSE": [
     "SOK"
   ],
@@ -2882,6 +2886,9 @@
   ],
   "HØJTGRIN": [
     "LATTERBRØL"
+  ],
+  "HØJTIDEN": [
+    "JULEN"
   ],
   "HØSTER": [
     "MEJER"
@@ -4626,6 +4633,9 @@
   "OPHØJET": [
     "ADLET"
   ],
+  "OPLYSE": [
+    "ILLUMINERE"
+  ],
   "OPLYSNINGER": [
     "INFO",
     "DATA"
@@ -5100,6 +5110,9 @@
   "RAMMER": [
     "KARME"
   ],
+  "RANGORDNE": [
+    "SEEDE"
+  ],
   "RANGORDNER": [
     "SEEDER"
   ],
@@ -5184,6 +5197,9 @@
   ],
   "RENDER": [
     "LØBER"
+  ],
+  "RENSE": [
+    "MUGE"
   ],
   "RENSEMIDDEL": [
     "SÆBE"
@@ -5967,6 +5983,9 @@
   "SPILLEBY": [
     "RENO"
   ],
+  "SPILLER": [
+    "LEGER"
+  ],
   "SPILLESTED": [
     "ØVELOKALE"
   ],
@@ -6714,7 +6733,8 @@
   ],
   "TONER": [
     "EER",
-    "LAER"
+    "LAER",
+    "REER"
   ],
   "TOP": [
     "ELITE",
