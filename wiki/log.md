@@ -2693,3 +2693,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-27 07:40 UTC] ingest | quiz | Hvor mange point giver den røde bold i snooker? | outcome=submitted
 
+## [2026-12-27 07:41 UTC] ingest | ordkløver | Category: `Park og vej`; answer pattern `10 / 8` | outcome=submitted
+
