@@ -2691,3 +2691,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-27 07:40 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-27 07:40 UTC] ingest | quiz | Hvor mange point giver den røde bold i snooker? | outcome=submitted
+
