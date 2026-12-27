@@ -2695,3 +2695,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-27 07:41 UTC] ingest | ordkløver | Category: `Park og vej`; answer pattern `10 / 8` | outcome=submitted
 
+## [2026-12-27 07:42 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
