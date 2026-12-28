@@ -2707,3 +2707,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-28 07:09 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-28 07:09 UTC] ingest | quiz | Hvor mange tidszoner er der i Rusland? | outcome=submitted
+
