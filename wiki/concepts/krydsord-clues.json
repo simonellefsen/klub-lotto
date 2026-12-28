@@ -693,6 +693,9 @@
   "BOR": [
     "B"
   ],
+  "BORDKLÆDER": [
+    "DUGE"
+  ],
   "BORNHOLMER": [
     "UR"
   ],
@@ -873,6 +876,9 @@
   ],
   "CEREMONI": [
     "DÅB"
+  ],
+  "CHANCER": [
+    "ODDS"
   ],
   "CHECKTAL": [
     "NITI"
@@ -1997,7 +2003,8 @@
     "BÆR",
     "NØD",
     "OLIVEN",
-    "VANDMELON"
+    "VANDMELON",
+    "JORDBÆR"
   ],
   "FRUGTDYRKER": [
     "ÆBLEAVLER"
@@ -3841,6 +3848,9 @@
   ],
   "LETVIND": [
     "BRISE"
+  ],
+  "LEVE": [
+    "BO"
   ],
   "LEVER": [
     "BOR"
@@ -6137,7 +6147,8 @@
   "STEMME": [
     "ALT",
     "BAS",
-    "VOTERE"
+    "VOTERE",
+    "TENOR"
   ],
   "STEN": [
     "RAL"
@@ -8219,6 +8230,9 @@
     "RUNER"
   ],
   "[IMG]SAILBOAT": [
+    "SKIB"
+  ],
+  "[IMG]SAILINGSHIP": [
     "SKIB"
   ],
   "[IMG]SAW": [
