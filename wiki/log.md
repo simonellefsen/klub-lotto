@@ -2725,3 +2725,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-29 08:10 UTC] ingest | quiz | Hvilken fransk ret består traditionelt af oksekød, rødvin, s… | outcome=submitted
 
+## [2026-12-29 08:10 UTC] ingest | ordkløver | Category: `Mad og drikke`; answer pattern `10` | outcome=submitted
+
