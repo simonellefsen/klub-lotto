@@ -2741,3 +2741,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-30 07:53 UTC] ingest | quiz | Hvilken cocktail består af rom, limejuice og sukkersirup? | outcome=submitted
 
+## [2026-12-30 07:54 UTC] ingest | ordkløver | Category: `Beklædning`; answer pattern `7 / 6` | outcome=submitted
+
