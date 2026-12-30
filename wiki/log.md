@@ -2739,3 +2739,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2026-12-30 07:53 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2026-12-30 07:53 UTC] ingest | quiz | Hvilken cocktail består af rom, limejuice og sukkersirup? | outcome=submitted
+
