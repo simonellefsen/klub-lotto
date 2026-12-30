@@ -1259,6 +1259,9 @@
   "EJER": [
     "HAR"
   ],
+  "EKSALTERET": [
+    "LØSSLUPPEN"
+  ],
   "EKSAMEN": [
     "HF"
   ],
@@ -1448,6 +1451,9 @@
   ],
   "FALDT": [
     "DALEDE"
+  ],
+  "FALDTSAMMEN": [
+    "RAMLEDE"
   ],
   "FALSK": [
     "UREEL",
@@ -1779,6 +1785,9 @@
   "FORFÆDRE": [
     "ANER"
   ],
+  "FORHØJNINGER": [
+    "TUER"
+  ],
   "FORKASTE": [
     "VRAGE"
   ],
@@ -1853,6 +1862,9 @@
   "FORRETNING": [
     "BUTIK"
   ],
+  "FORREVET": [
+    "LASET"
+  ],
   "FORRYKTE": [
     "VANVITTIGE"
   ],
@@ -1876,6 +1888,9 @@
   ],
   "FORSØMME": [
     "NEGLIGERE"
+  ],
+  "FORTABT": [
+    "LOST"
   ],
   "FORTE": [
     "F"
@@ -2030,6 +2045,9 @@
   ],
   "FRØ": [
     "ÆRT"
+  ],
+  "FRØTYPE": [
+    "SESAM"
   ],
   "FUGEMASSE": [
     "KIT"
@@ -4118,6 +4136,9 @@
   "MASSERE": [
     "ÆLTE"
   ],
+  "MATCH": [
+    "LANDSKAMP"
+  ],
   "MATERIALE": [
     "GLAS",
     "TRÆ",
@@ -4725,7 +4746,8 @@
     "VIA"
   ],
   "OVERDEL": [
-    "TRØJE"
+    "TRØJE",
+    "TOP"
   ],
   "OVERGANG": [
     "BRO",
@@ -4782,6 +4804,9 @@
   ],
   "PALADS": [
     "SLOT"
+  ],
+  "PALMTREE": [
+    "PALME"
   ],
   "PAPEGØJE": [
     "ARA",
@@ -5481,6 +5506,9 @@
     "STØT",
     "TRYGT"
   ],
+  "SIKRE": [
+    "SOLIDE"
+  ],
   "SIMPEL": [
     "ENKEL"
   ],
@@ -5669,7 +5697,11 @@
     "SKØRE"
   ],
   "SKUD": [
-    "GÆT"
+    "GÆT",
+    "KAST"
+  ],
+  "SKUEPLADS": [
+    "ARENA"
   ],
   "SKURE": [
     "UDHUSE"
@@ -7146,7 +7178,8 @@
     "NERVØST"
   ],
   "UVEJR": [
-    "ORKANER"
+    "ORKANER",
+    "STORM"
   ],
   "UVORN": [
     "FRÆK"
