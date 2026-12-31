@@ -458,6 +458,9 @@
     "SMS",
     "MMS"
   ],
+  "BESKEDEN": [
+    "YDMYG"
+  ],
   "BESKIDT": [
     "NUSSET",
     "UREN"
@@ -1185,7 +1188,8 @@
     "KVIE",
     "TIGER",
     "ÆSLER",
-    "ELGTYR"
+    "ELGTYR",
+    "MYRESLUGER"
   ],
   "DYRELIV": [
     "FAUNA"
@@ -1785,6 +1789,9 @@
   "FORFÆDRE": [
     "ANER"
   ],
+  "FORHØJE": [
+    "ØGE"
+  ],
   "FORHØJNINGER": [
     "TUER"
   ],
@@ -2093,7 +2100,8 @@
     "NATTERGALE",
     "UGLER",
     "PELIKANER",
-    "DUER"
+    "DUER",
+    "MUSVITTER"
   ],
   "FUGLEN": [
     "UGLEN",
@@ -2283,7 +2291,8 @@
     "OVERRÆKKE"
   ],
   "GIVER": [
-    "DONOR"
+    "DONOR",
+    "YDER"
   ],
   "GIVES": [
     "YDES"
@@ -2498,6 +2507,9 @@
   ],
   "GÅEFTER": [
     "HENTE"
+  ],
+  "GÅOP": [
+    "STIGE"
   ],
   "GÆRE": [
     "ULME"
@@ -5969,6 +5981,9 @@
     "ENE",
     "ALENE"
   ],
+  "SOMDETPLEJER": [
+    "UÆNDRET"
+  ],
   "SOMMERUDSTYR": [
     "SOLBRILLER"
   ],
@@ -6204,7 +6219,8 @@
     "REN"
   ],
   "STERILE": [
-    "GOLDE"
+    "GOLDE",
+    "RENE"
   ],
   "STERILT": [
     "RENT"
@@ -7034,6 +7050,9 @@
     "AVRA",
     "AK"
   ],
+  "UDEN": [
+    "U"
+  ],
   "UDENINDHOLD": [
     "TOM"
   ],
@@ -7054,6 +7073,9 @@
   ],
   "UDKIG": [
     "VAGT"
+  ],
+  "UDLÆGGE": [
+    "TYDE"
   ],
   "UDLØBERE": [
     "GRENE"
@@ -7207,7 +7229,8 @@
   ],
   "VALUTA": [
     "EURO",
-    "RUPI"
+    "RUPI",
+    "YEN"
   ],
   "VALUTAKODE": [
     "DKK"
@@ -8423,6 +8446,9 @@
     "TRÆ"
   ],
   "[IMG]TREEBRANCH": [
+    "GREN"
+  ],
+  "[IMG]TREEBRANCHWITHLEAVES": [
     "GREN"
   ],
   "[IMG]TREESTUMPWITHROOTS": [
