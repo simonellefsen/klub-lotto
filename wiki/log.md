@@ -2771,3 +2771,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2027-01-02 08:26 UTC] ingest | sudoku | 9x9 Sudoku | outcome=submitted
 
+## [2027-01-02 08:26 UTC] ingest | quiz | Hvad kaldes et dyr, der både er plante- og kødæder? | outcome=submitted
+
