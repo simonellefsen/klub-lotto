@@ -2775,3 +2775,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2027-01-02 08:27 UTC] ingest | ordkløver | Category: `Pleje og velvære`; answer pattern `7 / 7` | outcome=submitted
 
+## [2027-01-02 08:28 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
+
