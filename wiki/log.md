@@ -2779,3 +2779,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2027-01-02 08:32 UTC] ingest | krydsord | Danish clues-in-squares crossword | outcome=submitted
 
+## [2027-01-02 08:34 UTC] ingest | blok for blok | Reach 200 points (1010!-style block puzzle) | outcome=submitted
+
