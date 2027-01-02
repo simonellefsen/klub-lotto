@@ -1116,6 +1116,9 @@
   "DUFTMIDDEL": [
     "RØGELSE"
   ],
+  "DUNKEL": [
+    "MØRK"
+  ],
   "DUO": [
     "PAR"
   ],
@@ -2483,6 +2486,9 @@
   ],
   "GUF": [
     "SLIK"
+  ],
+  "GUIDETTUR": [
+    "OMVISNING"
   ],
   "GUITAR": [
     "GUITAR"
@@ -4733,6 +4739,9 @@
     "ESA",
     "NGO"
   ],
+  "ORIGINALEN": [
+    "ENEREN"
+  ],
   "ORIGINALER": [
     "ENERE"
   ],
@@ -5062,6 +5071,9 @@
   "PRÆCIS": [
     "NETOP"
   ],
+  "PRÆCISE": [
+    "EKSAKTE"
+  ],
   "PRÆSTEDRAGT": [
     "ORNAT"
   ],
@@ -5206,7 +5218,8 @@
     "TESKE",
     "KNIV",
     "TEN",
-    "SEGL"
+    "SEGL",
+    "OSTESKÆRER"
   ],
   "REDSKABER": [
     "ØKSER",
@@ -6684,7 +6697,8 @@
     "FLØDESOVS"
   ],
   "TILBEREDE": [
-    "PANERE"
+    "PANERE",
+    "KOGE"
   ],
   "TILBEREDT": [
     "STEGT"
@@ -7571,6 +7585,9 @@
   ],
   "X": [
     "TI"
+  ],
+  "YDERLIGERE": [
+    "MERE"
   ],
   "YNDIG": [
     "HENRIVENDE"

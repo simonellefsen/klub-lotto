@@ -2777,3 +2777,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2027-01-02 08:28 UTC] ingest | ordknuden | 5-letter Danish word puzzle | outcome=submitted
 
+## [2027-01-02 08:32 UTC] ingest | krydsord | Danish clues-in-squares crossword | outcome=submitted
+
