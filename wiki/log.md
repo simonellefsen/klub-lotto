@@ -2773,3 +2773,5 @@ Browse with `grep '^## \[' wiki/log.md | tail -10`.
 
 ## [2027-01-02 08:26 UTC] ingest | quiz | Hvad kaldes et dyr, der både er plante- og kødæder? | outcome=submitted
 
+## [2027-01-02 08:27 UTC] ingest | ordkløver | Category: `Pleje og velvære`; answer pattern `7 / 7` | outcome=submitted
+
